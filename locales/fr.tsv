@@ -1,0 +1,574 @@
+1 warning	1 avertissement
+A quieter Windows	Un Windows plus calme
+AI: delete	IA : supprimer
+AI: keep	IA : garder
+AI: leave	IA : laisser
+AI: take	IA : prendre
+AMD chipset	Chipset AMD
+About the ticked items or, if none, the largest ones in this list.	Sur les éléments cochés ou, à défaut, les plus gros de cette liste.
+Add folder	Ajouter un dossier
+Add to hosts	Ajouter à hosts
+Added by you	Ajouté par vous
+Ads in File Explorer	Publicités dans l'Explorateur
+Advertising	Publicité
+Advertising ID	Identifiant publicitaire
+Almost there	Presque fini
+Also show the contents of a file	Montrer aussi le contenu d'un fichier
+Also tick Windows look: it is what registers the fonts again.	Cochez aussi Apparence de Windows : c'est elle qui réenregistre les polices.
+Anyone with the backup and the password can enter your accounts. Use a strong password.	Quiconque a la sauvegarde et le mot de passe entre dans vos comptes. Choisissez un mot de passe solide.
+App sessions and settings	Sessions et réglages de l'application
+AppData folders the app does not know, up to 300 MB each	Dossiers AppData inconnus de l'appli, jusqu'à 300 Mo chacun
+Applies to your account. Anything saved inside them is deleted too.	Concerne votre compte. Ce qui est enregistré dedans est supprimé aussi.
+Apply	Appliquer
+Apply Windows settings	Appliquer les réglages de Windows
+Apply the Windows settings	Appliquer les réglages de Windows
+Applying Windows settings	Application des réglages de Windows
+Apps that came along	Applis fournies d'office
+Artificial intelligence	Intelligence artificielle
+Ask an AI for its opinion	Demander l'avis d'une IA
+Avoids mouse, keyboard and headset hiccups from ports going to sleep	Évite les accrocs de souris, clavier et casque dus aux ports en veille
+BIOS, sound, network and the rest	BIOS, son, réseau et le reste
+Back	Retour
+Backup made by Unwipe	Sauvegarde faite par Unwipe
+Backup password	Mot de passe de la sauvegarde
+Backup saved	Sauvegarde terminée
+Backup with a problem	Sauvegarde avec un problème
+Bar, islands and shell settings	Barre, îlots et réglages du shell
+Before saving	Avant de sauvegarder
+Bring back	Ramener
+Bring the files back	Ramener les fichiers
+Bring your things back	Retrouvez vos affaires
+Browsers	Navigateurs
+Builds and output	Builds et sorties
+Caches	Caches
+Can be downloaded again, but it is a large download. Delete it if you don't use it	Peut être retéléchargé, mais c'est volumineux. Supprimez-le si vous ne vous en servez pas
+Can be generated again	Peut être régénéré
+Cancel	Annuler
+Cancelled	Annulé
+Cargo git checkouts	Checkouts git de Cargo
+Cargo packages	Paquets Cargo
+Changing Windows	Modification de Windows
+Chats and settings, without the models	Conversations et réglages, sans les modèles
+Chats are tied to the path of each project. On the new Windows, create the user with the same name ({0}) and keep the projects in the same folders.	Les conversations sont liées au chemin de chaque projet. Dans le nouveau Windows, créez l'utilisateur avec le même nom ({0}) et gardez les projets dans les mêmes dossiers.
+Chats, memory and settings	Conversations, mémoire et réglages
+Chats, memory, skills and settings	Conversations, mémoire, skills et réglages
+Chats, memory, skills, plugins and settings of every account	Conversations, mémoire, skills, plugins et réglages de tous les comptes
+Chats, rules and settings	Conversations, règles et réglages
+Check again	Revérifier
+Check what is missing	Vérifier ce qui manque
+Checking projects and worktrees in git	Vérification des projets et worktrees dans git
+Checking the warnings	Vérification des avertissements
+Checking what is installed	Vérification des programmes installés
+Checking {0}	Vérification de {0}
+Choose folder	Choisir un dossier
+Choose items	Choisir les éléments
+Choose where to keep it	Choisir où la garder
+Cleanup	Nettoyage
+Cleanup done	Nettoyage terminé
+Click a step to review it or run it again.	Cliquez sur une étape pour la revoir ou la refaire.
+Clock and fan profiles	Profils de fréquence et de ventilateur
+Close the program first, or part of the cache will stay.	Fermez d'abord le programme, sinon une partie du cache restera.
+Close these before restoring: {0}.	Fermez avant de restaurer : {0}.
+Close these programs	Fermez ces programmes
+Closes a frozen program with a right-click	Ferme un programme bloqué d'un clic droit
+Cloud {0}	Cloud {0}
+Collapse	Réduire
+Conversations, browsers, program settings and folders go back to their places. Anything already there is renamed, never deleted.	Conversations, navigateurs, réglages des programmes et dossiers retrouvent leur place. Ce qui existe déjà est renommé, jamais supprimé.
+Copilot CLI, Continue, Aider and shared skills	Copilot CLI, Continue, Aider et skills partagées
+Copy	Copier
+Crash reports	Rapports de plantage
+Create the backup password	Créez le mot de passe de la sauvegarde
+Created right at the root of the disk	Créés directement à la racine du disque
+Data from a program I don't recognize. Check whose it is first	Données d'un programme que je ne reconnais pas. Vérifiez d'abord à qui elles sont
+Days without changes before a project counts as idle	Jours sans modification pour qu'un projet soit considéré inactif
+Delete	Supprimer
+Delete these for good, with no way back	Supprimer ceux-ci définitivement, sans retour possible
+Delete these items?	Supprimer ces éléments ?
+Delete ticked	Supprimer la sélection
+Deleted on {0} and already back, so the project is still in use	Supprimé le {0} et déjà revenu, donc le projet sert encore
+Deleting empties the Recycle Bin, with no way back.	À la suppression, vide la Corbeille, sans retour possible.
+Deleting opens the official removal screen.	À la suppression, ouvre l'écran officiel de désinstallation.
+Deleting removes it for good, without going through the Recycle Bin.	À la suppression, disparaît définitivement, sans passer par la Corbeille.
+Deleting removes the folder for good and git forgets the worktree. The branch stays.	À la suppression, le dossier disparaît définitivement et git oublie le worktree. La branche reste.
+Deleting sends it to the Recycle Bin. The space only comes back when the bin is emptied.	À la suppression, part à la Corbeille. L'espace ne revient que lorsqu'elle est vidée.
+Deleting {0}	Suppression de {0}
+Desktop	Bureau
+Desktop, taskbar, monitors and colors just as they are	Bureau, barre, écrans et couleurs tels quels
+Device Windows does not recognize	Périphérique que Windows ne reconnaît pas
+DirectX 10 and 11 games in borderless get the latency of full screen	Les jeux DirectX 10 et 11 sans bordure ont la latence du plein écran
+Dismiss	Ignorer
+Do it again	Refaire
+Documents	Documents
+Don't touch	Ne pas toucher
+Done	Terminé
+Done. Go back to Unwipe to check what is missing.	Terminé. Revenez à Unwipe pour vérifier ce qui manque.
+Done. Some settings only show after a restart.	Terminé. Certains réglages n'apparaissent qu'après un redémarrage.
+Download	Télécharger
+Downloaded, and the signature is the maker's. The installer opens and you choose the options.	Téléchargé, et la signature est celle du fabricant. L'installateur s'ouvre et vous choisissez les options.
+Downloads	Téléchargements
+Drivers	Pilotes
+Drivers from the source	Des pilotes pris à la source
+During setup, delete only the Windows partition ({0}). The other disks appear in the same list.	À l'installation, supprimez seulement la partition de Windows ({0}). Les autres disques figurent dans la même liste.
+Each block is worth {0}. Lit goes into the backup, dim stays behind.	Chaque bloc vaut {0}. Allumé, il part dans la sauvegarde ; éteint, il reste.
+Each part was checked on upload. Before formatting, test the return in Restore.	Chaque partie a été vérifiée à l'envoi. Avant de formater, testez le retour dans Restaurer.
+Edge no longer starts with Windows or keeps running after you close it	Edge ne démarre plus avec Windows et ne reste plus actif après sa fermeture
+Edge running hidden	Edge actif en arrière-plan
+Editor preferences	Préférences des éditeurs
+End task from the taskbar	Fin de tâche depuis la barre
+Entire profiles: favorites, history and extensions	Profils entiers : favoris, historique et extensions
+Every part matches what was saved.	Toutes les parties correspondent à ce qui a été sauvegardé.
+Everything	Tout
+Everything here is already on the main branch.	Tout ce qui est ici est déjà sur la branche principale.
+Everything is back	Tout est revenu
+Everything is encrypted. Keep the password away from this PC: without it nobody opens the backup, not even you.	Tout est chiffré. Gardez le mot de passe hors de ce PC : sans lui, personne n'ouvre la sauvegarde, pas même vous.
+Extra free space: {0}	Espace libre gagné : {0}
+Favorites, history and extensions	Favoris, historique et extensions
+Favorites, history, extensions and saved passwords	Favoris, historique, extensions et mots de passe enregistrés
+File Explorer and taskbar	Explorateur et barre
+Folder, hard drive or USB stick	Dossier, disque dur ou clé USB
+Fonts you installed	Polices installées par vous
+For those who play competitively and want everything the PC can give. Everything here can be undone.	Pour ceux qui jouent en compétition et veulent tout ce que le PC peut donner. Tout ici est réversible.
+Free up space	Libérer de l'espace
+From Windows Update	De Windows Update
+From Windows and your programs	De Windows et de vos programmes
+From the maker	Du fabricant
+Full context menu	Menu contextuel complet
+Game saves	Sauvegardes de jeux
+Games	Jeux
+Games: less input lag, steadier 1% lows	Jeux : moins d'input lag, 1% low plus stables
+Git did not respond. Check first	Git n'a pas répondu. Vérifiez d'abord
+Go to the Recycle Bin: {0} ({1})	Vont à la Corbeille : {0} ({1})
+Godot cache	Cache Godot
+Gone for good, no way back: {0} ({1})	Supprimés définitivement, sans retour possible : {0} ({1})
+Gradle cache	Cache Gradle
+Has a program inside, with no registered uninstaller	Contient un programme, sans désinstalleur enregistré
+Has other projects inside ({0}). Look at them one by one	Contient d'autres projets ({0}). Regardez-les un par un
+Helps you spot an .exe disguised as a document	Aide à repérer un .exe déguisé en document
+High performance	Performances élevées
+High performance keeps the CPU from slowing down between frames. On a laptop, use it plugged in.	Performances élevées empêche le processeur de ralentir entre les images. Sur un portable, utilisez-le branché.
+Holds back updates and background work while you play	Retient les mises à jour et les tâches de fond pendant que vous jouez
+I could not change the wallpaper. The image is in the restored folder.	Impossible de changer le fond d'écran. L'image est dans le dossier restauré.
+I could not remove: {0}.	Impossible de supprimer : {0}.
+I did not find Claude Code, Codex, Antigravity or OpenCode on this PC. Install one, sign in and try again.	Je n'ai trouvé ni Claude Code, ni Codex, ni Antigravity, ni OpenCode sur ce PC. Installez-en un, connectez-vous et réessayez.
+I did not find a complete backup here. Choose the folder that contains Unwipe and the date.	Je n'ai pas trouvé de sauvegarde complète ici. Choisissez le dossier qui contient Unwipe et la date.
+I did not find rclone on this PC	je n'ai pas trouvé rclone sur ce PC
+I did not find that AI on this PC.	Je n'ai pas trouvé cette IA sur ce PC.
+I do not know where this goes on this PC	je ne sais pas où remettre ceci sur ce PC
+I look at the whole disks and tell you what can go and why: caches, builds, idle projects, programs and large files. Nothing goes without your confirmation.	J'examine les disques entiers et je dis ce qui peut partir et pourquoi : caches, builds, projets inactifs, programmes et gros fichiers. Rien ne part sans votre confirmation.
+I look only in Windows Update and on the makers' sites. They receive the models of your parts, and nothing is installed without your click.	Je cherche uniquement dans Windows Update et sur les sites des fabricants. Ils reçoivent les modèles de vos composants, et rien n'est installé sans votre clic.
+I reopened the whole backup with your password, and everything matches.	J'ai rouvert toute la sauvegarde avec votre mot de passe, et tout correspond.
+Idle download	Téléchargement inactif
+Idle in the temp folder, but with a repository inside. Check that it isn't your work	Inactifs dans le dossier temporaire, mais avec un dépôt dedans. Vérifiez que ce n'est pas votre travail
+Idle project without git. This may be the only copy	Projet inactif et sans git. C'est peut-être la seule copie
+Idle project, but it has {0}	Projet inactif, mais il contient {0}
+Idle project. The commits are on the remote and it can be cloned again	Projet inactif. Les commits sont sur le dépôt distant et il peut être recloné
+Idle worktree, already merged and with nothing pending	Worktree inactif, déjà fusionné et sans rien en attente
+Idle worktree, but it has {0}	Worktree inactif, mais il contient {0}
+If the card and the motherboard support it, turn on Above 4G Decoding and Resizable BAR in the BIOS.	Si la carte graphique et la carte mère le permettent, activez Above 4G Decoding et Resizable BAR dans le BIOS.
+Ignored by git. Usually a build or render, check first	Ignoré par git. C'est souvent un build ou un rendu, vérifiez d'abord
+Ignored by git: {0}	Ignorés par git : {0}
+In a separate folder, for testing	Dans un dossier à part, pour tester
+In the background	En arrière-plan
+In the original place	À l'emplacement d'origine
+Install	Installer
+Install Windhawk first. Some settings live in the system registry and are not saved.	Installez d'abord Windhawk. Une partie des réglages est dans le registre système et n'est pas sauvegardée.
+Install my programs	Installer mes programmes
+Install the programs	Installer les programmes
+Install {0}	Installer {0}
+Installed mods and settings	Mods installés et réglages
+Installed programs	Programmes installés
+Installed.	Installé.
+Installed. Restart to finish.	Installé. Redémarrez pour terminer.
+Installing in the terminal. Let it finish.	Installation dans le terminal. Laissez-le terminer.
+Intel parts	Composants Intel
+Internet in Start search	Internet dans la recherche de Démarrer
+It is in the kept folder {0}	Se trouve dans le dossier conservé {0}
+It is in the temp folder and idle, but the name looks chosen by a person. Check first	Inactif dans le dossier temporaire, mais le nom semble choisi par quelqu'un. Vérifiez d'abord
+It only recommends: you do the picking. The question goes straight from this PC to your account at the chosen AI company.	Elle ne fait que recommander : c'est vous qui cochez. La question part de ce PC directement vers votre compte chez l'éditeur de l'IA choisie.
+Keep an eye on	À surveiller
+Keep and stop suggesting	Garder et ne plus suggérer
+Keep everything in {0}	Garder tout {0}
+Keep the backup until you have used the new Windows for a few days.	Gardez la sauvegarde jusqu'à avoir utilisé le nouveau Windows quelques jours.
+Keeps the picture and removes the promotional text	Garde l'image et retire les textes promotionnels
+Kept	Gardés
+Keys and access	Clés et accès
+Large file	Gros fichier
+Large files	Gros fichiers
+Large folder that is neither a project nor a known cache	Gros dossier qui n'est ni un projet ni un cache connu
+Large folders	Gros dossiers
+Last used	Dernière utilisation
+Leaves through the official uninstaller	Se retire avec le désinstalleur officiel
+Left out, because it is recreated or downloaded again: {0}	Laissé de côté, car recréé ou téléchargé à nouveau : {0}
+List of vaults and settings. The notes stay in your folders	Liste des coffres et réglages. Les notes restent dans vos dossiers
+Look	Apparence
+Looking at caches, programs and games	Examen des caches, programmes et jeux
+Looking for large files and folders	Recherche des gros fichiers et dossiers
+Looking for programs and folders	Recherche des programmes et dossiers
+Loose folders in {0}	Dossiers isolés dans {0}
+Low latency in windowed games	Faible latence des jeux en fenêtre
+Main repository of other worktrees ({0}). Deleting it breaks them all	Dépôt principal d'autres worktrees ({0}). Le supprimer les casse tous
+Main repository: {0}	Dépôt principal : {0}
+Mark as done	Marquer comme fait
+Measuring project builds	Mesure des builds de projets
+Measuring your personal files	Mesure de vos fichiers personnels
+Memory at {0} MT/s, but it reaches {1} MT/s	Mémoire à {0} MT/s, mais elle atteint {1} MT/s
+Memory database and pages	Base et pages de mémoire
+Memory, chats and settings	Mémoire, conversations et réglages
+Monitor at {0} Hz, but it reaches {1} Hz	Écran à {0} Hz, mais il atteint {1} Hz
+Music	Musique
+Name and version of each one, with VS Code extensions and npm packages	Nom et version de chacun, avec les extensions VS Code et les paquets npm
+Name, folder, size and number of files of each item. Passwords, keys and the Keys and access category never go.	Nom, dossier, taille et nombre de fichiers de chaque élément. Les mots de passe, les clés et la catégorie Clés et accès ne partent jamais.
+Name, folder, size, date and the app's reason for {0} items. No file contents.	Nom, dossier, taille, date et raison de l'app pour {0} éléments. Aucun contenu de fichier.
+No account connected, so nothing syncs: {0}.	Aucun compte connecté, donc rien n'est synchronisé : {0}.
+No record of when it was last opened. Leaves through the official uninstaller	Aucune trace de sa dernière ouverture. Se retire avec le désinstalleur officiel
+Node packages (npm install brings them back)	Paquets Node (npm install les ramène)
+None from the list is installed.	Aucune de la liste n'est installée.
+None starts by itself.	Aucun ne démarre tout seul.
+Not everything was restored	Tout n'a pas été restauré
+Nothing half-done was used.	Rien d'inachevé n'a été utilisé.
+Nothing has changed yet. Tick what you want and apply.	Rien n'a encore changé. Cochez ce que vous voulez et appliquez.
+Nothing has touched them for more than {0} days	Personne n'y touche depuis plus de {0} jours
+Nothing here.	Rien ici.
+Nothing newer for what is connected to this PC.	Rien de plus récent pour ce qui est connecté à ce PC.
+Nothing was deleted	Rien n'a été supprimé
+Old temporary files	Anciens temporaires
+On the way back, you choose whether to apply it. It may contain API keys kept in variables.	Au retour, vous choisissez de l'appliquer ou non. Peut contenir des clés d'API gardées dans des variables.
+Only one memory stick	Une seule barrette de mémoire
+Only the ones for your account	Seulement celles de votre compte
+Only what is safe and reversible: untick and apply to undo. Defender, Windows Update and the Store stay intact.	Seulement ce qui est sûr et réversible : décochez et appliquez pour annuler. Defender, Windows Update et le Store restent intacts.
+Only {0} free on this disk.	Seulement {0} libres sur ce disque.
+Only {0} free. It may fit once compressed, but it is risky.	Seulement {0} libres. Compressé, cela peut tenir, mais c'est risqué.
+Open	Ouvrir
+Open backup	Ouvrir la sauvegarde
+Open each AI and check that the conversations show up. If it asks, sign in again.	Ouvrez chaque IA et vérifiez que les conversations apparaissent. Reconnectez-vous si demandé.
+Open folder	Ouvrir le dossier
+Open in Explorer	Ouvrir dans l'Explorateur
+Open session and settings	Session ouverte et réglages
+Open support	Ouvrir le support
+Open the official removal screen: {0} ({1})	Ouvrent l'écran officiel de désinstallation : {0} ({1})
+Open the site	Ouvrir le site
+OpenAI app data	Données des applications OpenAI
+Opens a terminal and winget downloads each one from its official source.	Ouvre un terminal et winget télécharge chacun depuis sa source officielle.
+Opens a terminal, and winget downloads each one from the official source, along with extensions and npm packages. Accept the Windows prompts and come back here.	Ouvre un terminal, et winget télécharge chacun depuis la source officielle, avec les extensions et les paquets npm. Acceptez les demandes de Windows puis revenez ici.
+Optional diagnostic data	Données de diagnostic facultatives
+Optional. Uses the one you already have installed, and you see first what will be sent.	Facultatif. Utilise celle que vous avez déjà, et vous voyez d'abord ce qui sera envoyé.
+Orphan worktree: the main repository no longer knows it, so git cannot check it	Worktree orphelin : le dépôt principal ne le connaît plus, donc git ne peut pas le vérifier
+Other agents	Autres agents
+PATH, variables, scheduled tasks and startup programs	PATH, variables, tâches planifiées et programmes au démarrage
+PATH, variables, tasks and startup. Only adds what is missing.	PATH, variables, tâches et démarrage. N'ajoute que ce qui manque.
+PCI Express at full power	PCI Express à pleine puissance
+Password	Mot de passe
+Password ready.	Mot de passe prêt.
+Per-account settings and screenshots	Réglages par compte et captures
+Performance	Performances
+Personal files	Fichiers personnels
+Pictures	Images
+Portable programs that start with Windows	Programmes portables lancés avec Windows
+Power	Alimentation
+Preferences, shortcuts and add-ons	Préférences, raccourcis et add-ons
+Pressing Shift five times no longer pulls you out of the game. Takes effect at the next sign-in	Appuyer cinq fois sur Maj ne vous sort plus du jeu. Effectif à la prochaine connexion
+Previous version of Windows	Version précédente de Windows
+Privacy	Confidentialité
+Profiles, settings and aliases	Profils, réglages et alias
+Program list	Liste des programmes
+Programs	Programmes
+Programs that start with Windows	Programmes qui démarrent avec Windows
+Project in use	Projet en cours d'utilisation
+Projects	Projets
+Python cache	Cache Python
+Python environment	Environnement Python
+Reading the disks	Lecture des disques
+Reading the hardware and asking the official sources. It takes about 20 seconds.	Lecture du matériel et consultation des sources officielles. Environ 20 secondes.
+Reapplying the look	Rétablissement de l'apparence
+Recall	Recall
+Records of programs that crashed. Only useful to investigate the error	Traces de programmes qui ont planté. Utiles seulement pour chercher l'erreur
+Recycle Bin	Corbeille
+Recycle Bin ({0})	Corbeille ({0})
+Recycle Bin emptied, no way back: {0} ({1})	Corbeille vidée, sans retour possible : {0} ({1})
+Remove	Retirer
+Remove and apply	Supprimer et appliquer
+Remove these apps?	Supprimer ces applis ?
+Removes OneDrive and Microsoft 365 notices from folders	Retire les annonces OneDrive et Microsoft 365 dans les dossiers
+Removes the news panel from the taskbar	Retire le panneau d'actualités de la barre
+Removes tips, Start ads and apps Windows downloads without asking	Retire les conseils, les publicités de Démarrer et les applis que Windows télécharge sans demander
+Repeat the password	Répétez le mot de passe
+Resizable BAR is off	Resizable BAR est désactivé
+Restore	Restaurer
+Restore the look	Rétablir l'apparence
+Restore this last, with the programs already installed. Explorer restarts, and you can undo it. Icon and taskbar positions may change if the Windows version is different.	À restaurer en dernier, une fois les programmes installés. L'Explorateur redémarre, et c'est annulable. La position des icônes et de la barre peut changer si la version de Windows diffère.
+Restored	Restauré
+Restoring {0}	Restauration de {0}
+Review	À vérifier
+Review and save	Vérifier et sauvegarder
+Right-click opens straight to every option	Le clic droit ouvre directement toutes les options
+Run `wsl --shutdown` before saving. On the way back, reconnect with `wsl --import-in-place`.	Lancez `wsl --shutdown` avant de sauvegarder. Au retour, reconnectez avec `wsl --import-in-place`.
+Rust build	Compilation Rust
+Safe to delete	À supprimer
+Save	Sauvegarder
+Save backup	Lancer la sauvegarde
+Saved on {0} (UTC), by user {1}	Sauvegardé le {0} (UTC), par l'utilisateur {1}
+Saved, but the check failed: {0}. Do not format relying on this backup.	Sauvegardé, mais la vérification a échoué : {0}. Ne formatez pas avec cette sauvegarde.
+Saves and settings, without the games	Parties et réglages, sans les jeux
+Saves only the list, not the installers. winget installs the noted version, or the current one if it is no longer available.	Sauvegarde seulement la liste, pas les installateurs. winget installe la version notée, ou l'actuelle si elle n'est plus disponible.
+Saving {0}	Sauvegarde de {0}
+Scan again	Analyser à nouveau
+Scan the disks	Analyser les disques
+Scenes, profiles and plugins	Scènes, profils et plugins
+Scheduled tasks: {0} in place.	Tâches planifiées : {0} en place.
+Search	Rechercher
+Search Microsoft's catalog	Chercher dans le catalogue Microsoft
+Search again	Chercher à nouveau
+Search for drivers	Chercher des pilotes
+Search shows only what is on this PC	La recherche ne montre que ce qui est sur le PC
+See exactly what will be sent	Voir exactement ce qui sera envoyé
+Send to {0}	Envoyer à {0}
+Sends Microsoft only the minimum Windows requires	N'envoie à Microsoft que le minimum exigé par Windows
+Sent to the Recycle Bin: {0}. That space only comes back when it is emptied.	Envoyés à la Corbeille : {0}. Cet espace ne revient que lorsqu'elle est vidée.
+Sessions, history, skills and generated images	Sessions, historique, skills et images générées
+Settings	Réglages
+Settings and lists	Réglages et listes
+Settings and themes	Réglages et thèmes
+Settings of other programs	Réglages d'autres programmes
+Settings, shortcuts, snippets and local history	Réglages, raccourcis, snippets et historique local
+Show	Afficher
+Show file extensions	Afficher les extensions de fichier
+Shutting down really shuts down, so drivers start clean. Turning on takes a few seconds more	L'arrêt éteint vraiment, et les pilotes repartent à neuf. Le démarrage prend quelques secondes de plus
+Sign in to each profile's account to get the passwords back: {0}.	Connectez-vous au compte de chaque profil pour retrouver les mots de passe : {0}.
+Sign in to your accounts	Se connecter aux comptes
+Sign out and back in to complete the look. Taskbar icons only open once the programs are installed.	Déconnectez-vous puis reconnectez-vous pour compléter l'apparence. Les icônes de la barre ne s'ouvrent qu'une fois les programmes installés.
+Skins, layouts and settings	Skins, dispositions et réglages
+Start of {0}	Début de {0}
+Steadier 1% lows, but less protection against malicious drivers. Some anti-cheats require it on. Needs a restart	1% low plus stables, mais moins de protection contre les pilotes malveillants. Certains anti-cheats l'exigent. Redémarrage nécessaire
+Step by step	Pas à pas
+Stopping	Arrêt en cours
+Stops Windows from storing captures of your screen	Empêche Windows de garder des captures de votre écran
+Stops apps from using your profile for ads	Empêche les applis d'utiliser votre profil pour la publicité
+Suggest it again	Suggérer à nouveau
+Suggestions and self-installed apps	Suggestions et applis installées toutes seules
+Takes a minute or two on full disks.	Prend une ou deux minutes sur des disques pleins.
+Takes effect on the next scan.	S'applique à la prochaine analyse.
+Temporary files	Temporaires
+Temporary files with a git repository	Temporaires avec dépôt git
+Terminal and app sessions and settings	Sessions et réglages du terminal et de l'appli
+Terminal keys and logins	Clés et connexions du terminal
+Terminal, SSH and cloud logins	Accès au terminal, à SSH et au cloud
+Terraform plugins (terraform init brings them back)	Plugins Terraform (terraform init les ramène)
+That file usually holds a password or key, so I will not send it.	Ce fichier contient souvent un mot de passe ou une clé, je ne l'envoie donc pas.
+The AI did not answer within 3 minutes.	L'IA n'a pas répondu en 3 minutes.
+The AI said: {0}	L'IA a dit : {0}
+The Git project {0} has no copy on the internet. If it is not saved, it is lost.	Le projet Git {0} n'a pas de copie sur internet. S'il n'est pas sauvegardé, il est perdu.
+The WSL disk is still on this PC. Install WSL and run:	Le disque WSL est toujours sur ce PC. Installez WSL et lancez :
+The address is not the maker's, so nothing was downloaded.	L'adresse n'est pas celle du fabricant, donc rien n'a été téléchargé.
+The backup belongs to the user {0}, and this one is called {1}. AI conversations are tied to the folder path: for them to show up, use a user with the same name.	La sauvegarde vient de l'utilisateur {0}, et celui-ci s'appelle {1}. Les conversations des IA dépendent du chemin du dossier : pour les retrouver, utilisez un utilisateur du même nom.
+The backup did not finish	La sauvegarde n'est pas terminée
+The connected monitors are not the same as in the backup, so I left their position alone.	Les écrans connectés ne sont pas ceux de la sauvegarde, je n'ai donc pas touché à leur position.
+The download did not finish. Check the internet and try again.	Le téléchargement ne s'est pas terminé. Vérifiez la connexion et réessayez.
+The entire Linux system	Le système Linux entier
+The executables you downloaded and kept in a folder	Les exécutables téléchargés que vous gardez dans un dossier
+The file does not have the maker's signature, so I deleted it.	Le fichier n'a pas la signature du fabricant, je l'ai donc supprimé.
+The file does not have the maker's signature, so I did not open it.	Le fichier n'a pas la signature du fabricant, je ne l'ai donc pas ouvert.
+The full list appears in Restore.	La liste complète apparaît dans Restaurer.
+The graphics card and the SSD do not have to wake up in the middle of the action	La carte graphique et le SSD n'ont pas à se réveiller en pleine action
+The hosts file had {0} addresses that are missing here. Add them only if you recognize them:	Le fichier hosts contenait {0} adresses absentes ici. Ajoutez-les seulement si vous les reconnaissez :
+The install folder has projects of yours inside, and the uninstaller may take everything with it	Le dossier d'installation contient des projets à vous, et le désinstalleur peut tout emporter
+The look came back as files, but it was not applied: {0}	L'apparence est revenue sous forme de fichiers, mais n'a pas été appliquée : {0}
+The maker's page has what was made for this exact model	La page du fabricant contient ce qui a été fait pour ce modèle précis
+The pointer always moves in proportion to your hand. Takes effect at the next sign-in	Le pointeur suit toujours la main dans la même proportion. Effectif à la prochaine connexion
+The program rebuilds it on its own when needed	Le programme le recrée tout seul si besoin
+The rest of the folder	Le reste du dossier
+The two passwords do not match yet.	Les deux mots de passe ne sont pas encore identiques.
+The whole folder	Tout le dossier
+The {0} one. Choose the highest rate in Advanced display.	Celui en {0}. Choisissez la fréquence la plus élevée dans Affichage avancé.
+The {0}x{1} monitor at {2} Hz did not accept the saved configuration. Is the video driver installed?	L'écran {0}x{1} à {2} Hz n'a pas accepté la configuration sauvegardée. Le pilote vidéo est-il installé ?
+These did not answer: {0}. Check the internet and search again.	Ceux-ci n'ont pas répondu : {0}. Vérifiez la connexion et relancez la recherche.
+These do not start with Windows yet, because the program is not installed: {0}.	Ne démarrent pas encore avec Windows, car le programme n'est pas installé : {0}.
+These tasks need an administrator or another program. Import them in Task Scheduler: {0}.	Ces tâches exigent un administrateur ou un autre programme. Importez-les dans le Planificateur de tâches : {0}.
+This PC has no Windows license stored on the motherboard. Check that you have a key or a digital license before formatting.	Ce PC n'a pas de licence Windows inscrite dans la carte mère. Vérifiez que vous avez une clé ou une licence numérique avant de formater.
+This Windows does not have winget yet. Open the Microsoft Store, update App Installer and try again.	Ce Windows n'a pas encore winget. Ouvrez le Microsoft Store, mettez à jour le Programme d'installation d'application et réessayez.
+This Windows is older than the backup. The step by step is for after you reinstall.	Ce Windows est plus ancien que la sauvegarde. Le pas à pas sert après le formatage.
+This item cannot be deleted from here.	Cet élément ne peut pas être supprimé d'ici.
+This place is on the Windows disk and disappears when you format. Use it only for testing.	Cet emplacement est sur le disque de Windows et disparaît au formatage. À n'utiliser que pour un test.
+This program can open files on the PC by itself, and it cannot be blocked from here. If that bothers you, use Claude Code or Codex.	Ce programme peut ouvrir de lui-même des fichiers du PC, et on ne peut pas l'en empêcher d'ici. Si cela vous gêne, utilisez Claude Code ou Codex.
+Tick everything safe	Cocher tout ce qui est sûr
+Tick the ones that should stop starting by themselves. They stay installed, and unticking brings them back.	Cochez ceux qui ne doivent plus démarrer seuls. Ils restent installés, et décocher les rétablit.
+Tick to remove. They all come back through the Microsoft Store, but data stored in them is lost.	Cochez pour supprimer. Toutes reviennent par le Microsoft Store, mais leurs données sont perdues.
+Tick what it suggested	Cocher ce qu'elle propose
+Tips on the lock screen	Conseils sur l'écran de verrouillage
+To bring the look back, the taskbar disappears for a few seconds.	Pour rétablir l'apparence, la barre des tâches disparaît quelques secondes.
+To reinstall everything at once later	Pour tout réinstaller d'un coup ensuite
+To send straight to the cloud, set up rclone. Or choose your Google Drive folder.	Pour envoyer directement dans le cloud, configurez rclone. Ou choisissez le dossier Google Drive.
+Too big for the Recycle Bin: {0}	Trop gros pour la Corbeille : {0}
+Tune Windows	Régler Windows
+Turn off Fast startup	Désactiver le démarrage rapide
+Turn off Memory integrity	Désactiver l'intégrité de la mémoire
+Turn off background game recording	Désactiver l'enregistrement des jeux en arrière-plan
+Turn off mouse acceleration	Désactiver l'accélération de la souris
+Turn off the Sticky Keys shortcut	Désactiver le raccourci des touches rémanentes
+Turn on Game Mode	Activer le mode Jeu
+Turn on XMP or EXPO in the BIOS. It weighs heavily on 1% lows.	Activez XMP ou EXPO dans le BIOS. Cela pèse lourd sur les 1% low.
+Turn on hardware GPU scheduling	Activer la planification GPU matérielle
+Turning off services, network tweaks, timers and process priority: they promise a lot, usually deliver little and can break things. The native NVMe driver from Windows Server also stays out: there are reports of safe mode failing to start.	Désactiver des services, astuces réseau, minuteries et priorité des processus : beaucoup de promesses, souvent peu de gain, et des risques de casse. Le pilote NVMe natif de Windows Server reste aussi dehors : des échecs de démarrage en mode sans échec sont signalés.
+Turns off Game Bar capture. Keep it if you record with it	Désactive la capture de la Game Bar. À garder si vous enregistrez avec
+Turns the feature on, required by DLSS frame generation. Needs a restart	Active la fonction, exigée par la génération d'images du DLSS. Redémarrage nécessaire
+Two equal sticks double the bandwidth, and games feel it.	Deux barrettes identiques doublent la bande passante, et les jeux le sentent.
+USB ports always awake	Ports USB toujours éveillés
+Undo the look	Annuler l'apparence
+Undoing the look	Annulation de l'apparence
+Unity Library (Unity rebuilds it when opened)	Library Unity (Unity la recrée à l'ouverture)
+Unity temporary files	Temporaires Unity
+Unreal intermediates	Intermédiaires Unreal
+Untick all	Tout décocher
+Uploading updates to other PCs	Envoi de mises à jour à d'autres PC
+Use at least {0} characters.	Utilisez au moins {0} caractères.
+Use it here anyway	Utiliser ici quand même
+Variables and PATH: {0} updated.	Variables et PATH : {0} mises à jour.
+Videos	Vidéos
+Virtual machine or WSL disk. If you no longer use it, remove it through WSL, Hyper-V or VMware	Disque de machine virtuelle ou de WSL. S'il ne sert plus, retirez-le via WSL, Hyper-V ou VMware
+WSL stays on the other disk, but the new Windows does not know it. Reconnect with `wsl --import-in-place`: {0}.	WSL reste sur l'autre disque, mais le nouveau Windows ne le connaît pas. Reconnectez-le avec `wsl --import-in-place` : {0}.
+Wallpaper, icon positions, taskbar, Start, colors, cursor and monitors	Fond d'écran, position des icônes, barre, Démarrer, couleurs, curseur et écrans
+Wallpaper, icons, taskbar and monitors. The taskbar disappears for a few seconds, and you can undo it.	Fond d'écran, icônes, barre et écrans. La barre des tâches disparaît quelques secondes, et on peut annuler.
+Web build cache	Cache de build web
+What came back is not repeated: fix what is listed below and continue the step.	Ce qui est revenu n'est pas répété : réglez ce qui suit puis continuez l'étape.
+What can't be left behind?	Qu'est-ce qui ne peut pas rester ?
+What is taking up space?	Qu'est-ce qui prend de la place ?
+What it will see	Ce qu'elle va voir
+What no backup brings back on its own.	Ce qu'aucune sauvegarde ne ramène seule.
+What was left out on purpose	Ce qui a été laissé de côté exprès
+What weighs the most, and only you can change	Ce qui pèse le plus, et que vous seul pouvez changer
+Whatever already exists there is renamed, never deleted. Close the programs first.	Ce qui existe déjà est renommé, jamais supprimé. Fermez d'abord les programmes.
+Where is the backup?	Où est la sauvegarde ?
+Widgets and news	Widgets et actualités
+Window managers and bars	Gestionnaires de fenêtres et barres
+Window zones, shortcuts and settings	Zones de fenêtre, raccourcis et réglages
+Windows Update did not install everything (code {0}). Try again in Windows Settings.	Windows Update n'a pas tout installé (code {0}). Réessayez dans les Paramètres Windows.
+Windows Update downloads	Téléchargements de Windows Update
+Windows Update is downloading and installing. It may take a few minutes.	Windows Update télécharge et installe. Cela peut prendre quelques minutes.
+Windows asks for permission once and creates a restore point first, if that is turned on.	Windows demande l'autorisation une fois et crée d'abord un point de restauration, si c'est activé.
+Windows could not open it, or you cancelled	Windows n'a pas pu l'ouvrir, ou vous avez annulé
+Windows did not grant administrator permission, so nothing changed.	Windows n'a pas accordé les droits d'administrateur, rien n'a donc changé.
+Windows itself is the one that cleans this safely	C'est Windows lui-même qui nettoie cela sans risque
+Windows look	Apparence de Windows
+Windows returned the error {0}	Windows a renvoyé l'erreur {0}
+Windows settings	Réglages de Windows
+Windows temporary files	Temporaires de Windows
+Without a driver	Sans pilote
+Worktree in use	Worktree en cours d'utilisation
+Worktree locked on purpose (git worktree lock)	Worktree verrouillé volontairement (git worktree lock)
+Worktree with a broken .git file, so git cannot check it	Worktree au fichier .git abîmé, donc git ne peut pas le vérifier
+You can test it in a separate folder before formatting, without touching anything on the PC.	Vous pouvez tester dans un dossier à part avant de formater, sans toucher au PC.
+You chose to keep it on {0}	Vous avez choisi de le garder le {0}
+You passed on it {0} times, so I stopped suggesting it on {1}	Vous l'avez laissé passer {0} fois, donc je ne le suggère plus depuis le {1}
+Your PC at full speed	Votre PC à pleine vitesse
+Your Ryzen X3D has two groups of cores, and AMD recommends Balanced so games stay on the one with more cache.	Votre Ryzen X3D a deux groupes de cœurs, et AMD recommande Utilisation normale pour que les jeux restent sur celui qui a le plus de cache.
+Your folders on the Windows disk	Vos dossiers sur le disque de Windows
+Your upload stops serving updates to the internet	Votre connexion ne sert plus à envoyer des mises à jour sur internet
+a backup with this name already exists, try again in a second	une sauvegarde porte déjà ce nom, réessayez dans une seconde
+already like this	déjà le cas
+and {0} more	et {0} de plus
+cancelled	annulé
+changed or failed while copying	modifié ou en échec pendant la copie
+changed since the scan, so I can no longer be sure it can be generated again	modifié depuis l'analyse, donc je ne peux plus garantir qu'il se régénère
+changed since the scan: {0}	modifié depuis l'analyse : {0}
+commits outside any branch: {0}	commits hors de toute branche : {0}
+copied while the program was open, may be incomplete	copié avec le programme ouvert, peut être incomplet
+could not check the path: {0}	impossible de vérifier le chemin : {0}
+could not copy all the taskbar icons	impossible de copier toutes les icônes de la barre
+could not copy the Start menu	impossible de copier le menu Démarrer
+could not copy the wallpaper	impossible de copier le fond d'écran
+could not generate: {0}	impossible de générer : {0}
+could not open	non ouvert
+could not open {0}: {1}	impossible d'ouvrir {0} : {1}
+could not reconnect folder {0} to {1}	impossible de relier le dossier {0} à {1}
+could not save what you chose to keep: {0}	impossible d'enregistrer ce que vous gardez : {0}
+dangerous path inside the backup	chemin dangereux dans la sauvegarde
+deleted only part of it. The rest is in {0} ({1})	suppression partielle. Le reste est dans {0} ({1})
+does not fit in the Recycle Bin. Tick the option to delete for good to remove it	ne tient pas dans la Corbeille. Cochez l'option de suppression définitive pour le retirer
+done	fait
+exists only in the cloud	n'existe que dans le cloud
+failed without saying why	échec sans explication
+files that git ignores and that won't come back: {0}	fichiers ignorés par git et irrécupérables : {0}
+has an Unwipe backup inside	contient une sauvegarde Unwipe
+in use by a program, or no permission. Nothing was deleted	utilisé par un programme, ou sans autorisation. Rien n'a été supprimé
+is a protected folder (credentials, AIs or Windows)	est un dossier protégé (identifiants, IA ou Windows)
+is a shortcut to another folder, I did not follow it	est un raccourci vers un autre dossier, je ne l'ai pas suivi
+is a shortcut to another place	est un raccourci vers un autre endroit
+is a system or personal folder, or has one inside	est un dossier système ou personnel, ou en contient un
+is a whole disk or a network folder	est un disque entier ou un dossier réseau
+is the folder this app is running from	est le dossier d'où cette app s'exécute
+list	liste
+maker not on my list	fabricant absent de ma liste
+needs administrator	administrateur requis
+no longer exists	n'existe plus
+no remote, exists only on this PC	sans dépôt distant, n'existe que sur ce PC
+open in another program	ouvert par un autre programme
+other caches	autres caches
+part {0} is damaged or incomplete	la partie {0} est endommagée ou incomplète
+stashes: {0}	stashes enregistrés : {0}
+the Recycle Bin did not take {0}	la Corbeille n'a pas pris {0}
+the Recycle Bin refused: {0}	la Corbeille a refusé : {0}
+the folder is gone, but the record stayed. Run `git worktree prune` in the main repository	le dossier est parti, mais l'enregistrement est resté. Lancez `git worktree prune` dans le dépôt principal
+the key file is damaged	le fichier de la clé est endommagé
+the look file is damaged	le fichier d'apparence est endommagé
+the manifest is damaged	le manifeste est endommagé
+the manifest points outside the backup	le manifeste pointe hors de la sauvegarde
+the password is too short	le mot de passe est trop court
+the program list is not in this backup	la liste des programmes n'est pas dans cette sauvegarde
+the settings file is damaged	le fichier de réglages est endommagé
+this backup was made by a newer version of the app	cette sauvegarde vient d'une version plus récente de l'appli
+this item is protected	cet élément est protégé
+today	aujourd'hui
+uncommitted files: {0}	fichiers sans commit : {0}
+unexpected error, stopped at this item	erreur inattendue, arrêt sur cet élément
+unexpected file type in the backup	type de fichier inattendu dans la sauvegarde
+unknown	date inconnue
+unknown item inside the backup	élément inconnu dans la sauvegarde
+unmerged branch, but already pushed to the remote	branche non fusionnée, mais déjà poussée
+unmerged branch, unpushed commits: {0}	branche non fusionnée, commits non poussés : {0}
+unpushed commits: {0}	commits non poussés : {0}
+up to date	à jour
+wrong password	mot de passe incorrect
+yesterday	hier
+{0} Git projects here have no copy on the internet, such as {1}. If they are not saved, they are lost.	{0} projets Git ici n'ont pas de copie sur internet, comme {1}. S'ils ne sont pas sauvegardés, ils sont perdus.
+{0} already existed and became {1}	{0} existait déjà et est devenu {1}
+{0} already exists	{0} existe déjà
+{0} browsers	Navigateurs {0}
+{0} cache	Cache {0}
+{0} changes to apply	{0} changements à appliquer
+{0} days ago	il y a {0} jours
+{0} did not return an answer I understand. Open it once and check that you are signed in.	{0} n'a pas renvoyé de réponse compréhensible. Ouvrez-le une fois et vérifiez que vous êtes connecté.
+{0} does not match what was saved	{0} ne correspond pas à ce qui a été sauvegardé
+{0} files were left out	{0} fichiers laissés de côté
+{0} files, {1}. I only read names, sizes and dates.	{0} fichiers, {1}. Je ne lis que les noms, tailles et dates.
+{0} free	{0} libres
+{0} free of {1}	{0} libres sur {1}
+{0} is in use. Close the program and try again ({1})	{0} est en cours d'utilisation. Fermez le programme et réessayez ({1})
+{0} is looking at the list	{0} examine la liste
+{0} items	{0} éléments
+{0} items in {1}	{0} éléments dans {1}
+{0} items ticked	{0} éléments cochés
+{0} items ticked, out of {1} found	{0} éléments cochés, sur {1} trouvés
+{0} items, {1}	{0} éléments, {1}
+{0} items. Emptying it removes the chance to undo	{0} éléments. La vider supprime toute chance d'annuler
+{0} items. Nothing was thrown away in the last 30 days	{0} éléments. Rien n'a été jeté ces 30 derniers jours
+{0} locks passwords and logins to this Windows, and they will not open on the new one. Sometimes extensions are turned off too. Sync the account or export the passwords before formatting.	{0} lie mots de passe et connexions à ce Windows, et ils ne s'ouvriront pas sur le nouveau. Parfois les extensions sont aussi désactivées. Synchronisez le compte ou exportez les mots de passe avant de formater.
+{0} look settings were not applied.	{0} réglages d'apparence n'ont pas été appliqués.
+{0} missing. Install the ones you still use from here:	Il en manque {0}. Installez d'ici ceux que vous utilisez encore :
+{0} models	Modèles {0}
+{0} months ago	il y a {0} mois
+{0} of {1}	{0} sur {1}
+{0} of {1} stayed, in use by a program	{0} sur {1} sont restés, utilisés par un programme
+{0} of {1} ticked	{0} sur {1} cochés
+{0} profiles: favorites, history and extensions	{0} profils : favoris, historique et extensions
+{0} removed here so far, in {1} items.	{0} déjà supprimés ici, en {1} éléments.
+{0} system folders were left out for lack of permission. That is normal.	{0} dossiers système ont été ignorés faute d'autorisation. C'est normal.
+{0} warnings	{0} avertissements
+{0} would take {1} of {2} items. The reason is shown in each one.	{0} prendrait {1} éléments sur {2}. La raison figure dans chacun.
+{0} years ago	il y a {0} ans
+{0}'s official tool finds out what is missing and installs it	L'outil officiel de {0} trouve ce qui manque et l'installe
+{0}, the latest one	{0}, la plus récente
+{0}. Nothing was deleted	{0}. Rien n'a été supprimé
+{0}. The project is idle	{0}. Le projet est inactif
+{0}. The project is idle, but I can't be sure everything can be downloaded again	{0}. Le projet est inactif, mais je ne garantis pas que tout puisse être retéléchargé
+{0}. The project is in use	{0}. Le projet est en cours d'utilisation
+{0}. While open they lock files, and whatever cannot be read is left out.	{0}. Ouverts, ils verrouillent des fichiers, et ce qui ne peut être lu est laissé de côté.
+{0}: I opened the removal screen. Finish there and scan again.	{0} : j'ai ouvert l'écran de désinstallation. Terminez là-bas, puis relancez l'analyse.

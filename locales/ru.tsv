@@ -1,0 +1,574 @@
+1 warning	1 предупреждение
+A quieter Windows	Более тихая Windows
+AI: delete	ИИ: удалить
+AI: keep	ИИ: оставить
+AI: leave	ИИ: оставить
+AI: take	ИИ: взять
+AMD chipset	Чипсет AMD
+About the ticked items or, if none, the largest ones in this list.	Об отмеченных элементах, а без отметок о самых больших в списке.
+Add folder	Добавить папку
+Add to hosts	Добавить в hosts
+Added by you	Добавлено вами
+Ads in File Explorer	Реклама в Проводнике
+Advertising	Реклама
+Advertising ID	Рекламный идентификатор
+Almost there	Осталось немного
+Also show the contents of a file	Показать и содержимое файла
+Also tick Windows look: it is what registers the fonts again.	Отметьте и «Оформление Windows»: оно заново регистрирует шрифты.
+Anyone with the backup and the password can enter your accounts. Use a strong password.	Тот, у кого есть копия и пароль, войдёт в ваши аккаунты. Выберите надёжный пароль.
+App sessions and settings	Сеансы и настройки приложения
+AppData folders the app does not know, up to 300 MB each	Папки AppData, которых приложение не знает, до 300 МБ каждая
+Applies to your account. Anything saved inside them is deleted too.	Действует для вашего аккаунта. Всё сохранённое внутри тоже удалится.
+Apply	Применить
+Apply Windows settings	Применить настройки Windows
+Apply the Windows settings	Применить настройки Windows
+Applying Windows settings	Применяю настройки Windows
+Apps that came along	Предустановленные приложения
+Artificial intelligence	Искусственный интеллект
+Ask an AI for its opinion	Спросить мнение ИИ
+Avoids mouse, keyboard and headset hiccups from ports going to sleep	Мышь, клавиатура и гарнитура не сбоят из-за засыпающих портов
+BIOS, sound, network and the rest	BIOS, звук, сеть и остальное
+Back	Назад
+Backup made by Unwipe	Копия, созданная Unwipe
+Backup password	Пароль копии
+Backup saved	Копия сохранена
+Backup with a problem	Копия с проблемой
+Bar, islands and shell settings	Панель, острова и настройки оболочки
+Before saving	Перед сохранением
+Bring back	Вернуть
+Bring the files back	Вернуть файлы
+Bring your things back	Верните свои вещи
+Browsers	Браузеры
+Builds and output	Сборки и результаты
+Caches	Кэш
+Can be downloaded again, but it is a large download. Delete it if you don't use it	Можно скачать снова, но объём большой. Удалите, если не пользуетесь
+Can be generated again	Можно создать заново
+Cancel	Отмена
+Cancelled	Отменено
+Cargo git checkouts	Git-копии Cargo
+Cargo packages	Пакеты Cargo
+Changing Windows	Меняю Windows
+Chats and settings, without the models	Чаты и настройки, без моделей
+Chats are tied to the path of each project. On the new Windows, create the user with the same name ({0}) and keep the projects in the same folders.	Чаты привязаны к пути каждого проекта. В новой Windows создайте пользователя с тем же именем ({0}) и оставьте проекты в тех же папках.
+Chats, memory and settings	Чаты, память и настройки
+Chats, memory, skills and settings	Чаты, память, навыки и настройки
+Chats, memory, skills, plugins and settings of every account	Чаты, память, навыки, плагины и настройки всех аккаунтов
+Chats, rules and settings	Чаты, правила и настройки
+Check again	Проверить снова
+Check what is missing	Проверить, чего не хватает
+Checking projects and worktrees in git	Проверка проектов и worktree в git
+Checking the warnings	Проверяю предупреждения
+Checking what is installed	Проверка установленных программ
+Checking {0}	Проверяю: {0}
+Choose folder	Выбрать папку
+Choose items	Выбрать элементы
+Choose where to keep it	Выбрать, где хранить
+Cleanup	Очистка
+Cleanup done	Очистка завершена
+Click a step to review it or run it again.	Нажмите на шаг, чтобы посмотреть или повторить его.
+Clock and fan profiles	Профили частот и вентиляторов
+Close the program first, or part of the cache will stay.	Сначала закройте программу, иначе часть кэша останется.
+Close these before restoring: {0}.	Закройте перед восстановлением: {0}.
+Close these programs	Закройте эти программы
+Closes a frozen program with a right-click	Закрывает зависшую программу правой кнопкой
+Cloud {0}	Облако {0}
+Collapse	Свернуть
+Conversations, browsers, program settings and folders go back to their places. Anything already there is renamed, never deleted.	Беседы, браузеры, настройки программ и папки вернутся на место. То, что уже есть, переименуется, но не удалится.
+Copilot CLI, Continue, Aider and shared skills	Copilot CLI, Continue, Aider и общие навыки
+Copy	Копировать
+Crash reports	Отчёты о сбоях
+Create the backup password	Придумайте пароль для копии
+Created right at the root of the disk	Созданы прямо в корне диска
+Data from a program I don't recognize. Check whose it is first	Данные незнакомой программы. Сначала проверьте, чьи они
+Days without changes before a project counts as idle	Сколько дней без изменений, чтобы проект считался неактивным
+Delete	Удалить
+Delete these for good, with no way back	Удалить их навсегда, без возврата
+Delete these items?	Удалить эти элементы?
+Delete ticked	Удалить отмеченное
+Deleted on {0} and already back, so the project is still in use	Удалено {0} и уже вернулось, значит проект ещё используется
+Deleting empties the Recycle Bin, with no way back.	При удалении корзина очистится без возможности возврата.
+Deleting opens the official removal screen.	При удалении откроется официальное окно удаления.
+Deleting removes it for good, without going through the Recycle Bin.	При удалении исчезнет навсегда, минуя корзину.
+Deleting removes the folder for good and git forgets the worktree. The branch stays.	При удалении папка исчезнет навсегда, а git забудет worktree. Ветка останется.
+Deleting sends it to the Recycle Bin. The space only comes back when the bin is emptied.	При удалении попадёт в корзину. Место освободится только после её очистки.
+Deleting {0}	Удаление: {0}
+Desktop	Рабочий стол
+Desktop, taskbar, monitors and colors just as they are	Рабочий стол, панель, мониторы и цвета как есть
+Device Windows does not recognize	Устройство, которое Windows не распознаёт
+DirectX 10 and 11 games in borderless get the latency of full screen	Игры DirectX 10 и 11 в окне без рамки получают задержку как в полноэкранном режиме
+Dismiss	Скрыть
+Do it again	Повторить
+Documents	Документы
+Don't touch	Не трогать
+Done	Готово
+Done. Go back to Unwipe to check what is missing.	Готово. Вернитесь в Unwipe и проверьте, чего не хватает.
+Done. Some settings only show after a restart.	Готово. Некоторые изменения видны только после перезагрузки.
+Download	Скачать
+Downloaded, and the signature is the maker's. The installer opens and you choose the options.	Скачано, подпись принадлежит производителю. Откроется установщик, и вы выберете параметры.
+Downloads	Загрузки
+Drivers	Драйверы
+Drivers from the source	Драйверы из первоисточника
+During setup, delete only the Windows partition ({0}). The other disks appear in the same list.	При установке удалите только раздел Windows ({0}). Остальные диски будут в том же списке.
+Each block is worth {0}. Lit goes into the backup, dim stays behind.	Каждый блок равен {0}. Горящий попадёт в копию, тусклый останется.
+Each part was checked on upload. Before formatting, test the return in Restore.	Каждая часть проверена при загрузке. Перед форматированием проверьте возврат в разделе «Восстановить».
+Edge no longer starts with Windows or keeps running after you close it	Edge больше не запускается с Windows и не остаётся в фоне после закрытия
+Edge running hidden	Скрытая работа Edge
+Editor preferences	Настройки редакторов
+End task from the taskbar	Снять задачу с панели задач
+Entire profiles: favorites, history and extensions	Профили целиком: закладки, история и расширения
+Every part matches what was saved.	Все части совпадают с сохранённым.
+Everything	Всё
+Everything here is already on the main branch.	Всё отсюда уже есть в главной ветке.
+Everything is back	Всё на месте
+Everything is encrypted. Keep the password away from this PC: without it nobody opens the backup, not even you.	Всё шифруется. Храните пароль не на этом ПК: без него копию не откроет никто, даже вы.
+Extra free space: {0}	Освобождено места: {0}
+Favorites, history and extensions	Закладки, история и расширения
+Favorites, history, extensions and saved passwords	Закладки, история, расширения и сохранённые пароли
+File Explorer and taskbar	Проводник и панель задач
+Folder, hard drive or USB stick	Папка, диск или флешка
+Fonts you installed	Шрифты, установленные вами
+For those who play competitively and want everything the PC can give. Everything here can be undone.	Для тех, кто играет соревновательно и хочет получить от ПК всё. Всё здесь можно отменить.
+Free up space	Освободить место
+From Windows Update	Из Windows Update
+From Windows and your programs	Windows и ваших программ
+From the maker	От производителя
+Full context menu	Полное контекстное меню
+Game saves	Сохранения игр
+Games	Игры
+Games: less input lag, steadier 1% lows	Игры: меньше задержка ввода, стабильнее 1% low
+Git did not respond. Check first	Git не ответил. Сначала проверьте
+Go to the Recycle Bin: {0} ({1})	Попадут в корзину: {0} ({1})
+Godot cache	Кэш Godot
+Gone for good, no way back: {0} ({1})	Исчезнут навсегда, без возврата: {0} ({1})
+Gradle cache	Кэш Gradle
+Has a program inside, with no registered uninstaller	Внутри есть программа без зарегистрированного деинсталлятора
+Has other projects inside ({0}). Look at them one by one	Внутри есть другие проекты ({0}). Просмотрите по одному
+Helps you spot an .exe disguised as a document	Помогает заметить .exe под видом документа
+High performance	Высокая производительность
+High performance keeps the CPU from slowing down between frames. On a laptop, use it plugged in.	Высокая производительность не даёт процессору замедляться между кадрами. На ноутбуке используйте от сети.
+Holds back updates and background work while you play	Сдерживает обновления и фоновые задачи во время игры
+I could not change the wallpaper. The image is in the restored folder.	Не удалось сменить обои. Картинка лежит в восстановленной папке.
+I could not remove: {0}.	Не удалось удалить: {0}.
+I did not find Claude Code, Codex, Antigravity or OpenCode on this PC. Install one, sign in and try again.	На этом ПК нет Claude Code, Codex, Antigravity или OpenCode. Установите что-то из них, войдите в аккаунт и попробуйте снова.
+I did not find a complete backup here. Choose the folder that contains Unwipe and the date.	Здесь нет полной копии. Выберите папку, в имени которой есть Unwipe и дата.
+I did not find rclone on this PC	rclone не найден на этом ПК
+I did not find that AI on this PC.	Этот ИИ не найден на ПК.
+I do not know where this goes on this PC	непонятно, куда это вернуть на этом ПК
+I look at the whole disks and tell you what can go and why: caches, builds, idle projects, programs and large files. Nothing goes without your confirmation.	Я просматриваю диски целиком и говорю, что можно удалить и почему: кэш, сборки, неактивные проекты, программы и большие файлы. Ничего не удаляется без вашего подтверждения.
+I look only in Windows Update and on the makers' sites. They receive the models of your parts, and nothing is installed without your click.	Я ищу только в Windows Update и на сайтах производителей. Они получают модели ваших комплектующих, и без вашего щелчка ничего не устанавливается.
+I reopened the whole backup with your password, and everything matches.	Я заново открыл всю копию с вашим паролем, всё совпадает.
+Idle download	Старая загрузка
+Idle in the temp folder, but with a repository inside. Check that it isn't your work	Лежат во временной папке без дела, но внутри есть репозиторий. Проверьте, не ваша ли это работа
+Idle project without git. This may be the only copy	Неактивный проект без git. Возможно, это единственная копия
+Idle project, but it has {0}	Неактивный проект, но есть {0}
+Idle project. The commits are on the remote and it can be cloned again	Неактивный проект. Коммиты есть на удалённом сервере, его можно клонировать снова
+Idle worktree, already merged and with nothing pending	Неактивный worktree, уже слит, ничего не осталось
+Idle worktree, but it has {0}	Неактивный worktree, но есть {0}
+If the card and the motherboard support it, turn on Above 4G Decoding and Resizable BAR in the BIOS.	Если видеокарта и плата поддерживают, включите Above 4G Decoding и Resizable BAR в BIOS.
+Ignored by git. Usually a build or render, check first	Игнорируется git. Обычно это сборка или рендер, сначала проверьте
+Ignored by git: {0}	Игнорируется git: {0}
+In a separate folder, for testing	В отдельную папку, для проверки
+In the background	В фоне
+In the original place	На прежнее место
+Install	Установить
+Install Windhawk first. Some settings live in the system registry and are not saved.	Сначала установите Windhawk. Часть настроек хранится в системном реестре и не сохраняется.
+Install my programs	Установить мои программы
+Install the programs	Установить программы
+Install {0}	Установить: {0}
+Installed mods and settings	Установленные моды и настройки
+Installed programs	Установленные программы
+Installed.	Установлено.
+Installed. Restart to finish.	Установлено. Перезагрузите, чтобы завершить.
+Installing in the terminal. Let it finish.	Идёт установка в терминале. Дождитесь конца.
+Intel parts	Компоненты Intel
+Internet in Start search	Интернет в поиске меню «Пуск»
+It is in the kept folder {0}	Находится в сохраняемой папке {0}
+It is in the temp folder and idle, but the name looks chosen by a person. Check first	Лежит во временной папке без дела, но имя похоже на данное человеком. Сначала проверьте
+It only recommends: you do the picking. The question goes straight from this PC to your account at the chosen AI company.	ИИ только советует, отмечаете вы. Вопрос уходит с этого ПК напрямую в ваш аккаунт у выбранной компании.
+Keep an eye on	Обратите внимание
+Keep and stop suggesting	Оставить и больше не предлагать
+Keep everything in {0}	Оставить всё из {0}
+Keep the backup until you have used the new Windows for a few days.	Храните копию, пока не поработаете в новой Windows несколько дней.
+Keeps the picture and removes the promotional text	Картинка остаётся, рекламные тексты исчезают
+Kept	Оставленные
+Keys and access	Ключи и доступы
+Large file	Большой файл
+Large files	Большие файлы
+Large folder that is neither a project nor a known cache	Большая папка, не проект и не известный кэш
+Large folders	Большие папки
+Last used	Последнее использование
+Leaves through the official uninstaller	Удаляется официальным деинсталлятором
+Left out, because it is recreated or downloaded again: {0}	Не войдёт, потому что создаётся или скачивается заново: {0}
+List of vaults and settings. The notes stay in your folders	Список хранилищ и настройки. Заметки остаются в ваших папках
+Look	Оформление
+Looking at caches, programs and games	Просмотр кэша, программ и игр
+Looking for large files and folders	Поиск больших файлов и папок
+Looking for programs and folders	Ищу программы и папки
+Loose folders in {0}	Отдельные папки в {0}
+Low latency in windowed games	Низкая задержка в оконных играх
+Main repository of other worktrees ({0}). Deleting it breaks them all	Главный репозиторий других worktree ({0}). Удаление сломает их все
+Main repository: {0}	Главный репозиторий: {0}
+Mark as done	Отметить как готовое
+Measuring project builds	Измерение сборок проектов
+Measuring your personal files	Измеряю ваши личные файлы
+Memory at {0} MT/s, but it reaches {1} MT/s	Память на {0} МТ/с, но может {1} МТ/с
+Memory database and pages	База и страницы памяти
+Memory, chats and settings	Память, чаты и настройки
+Monitor at {0} Hz, but it reaches {1} Hz	Монитор на {0} Гц, но может {1} Гц
+Music	Музыка
+Name and version of each one, with VS Code extensions and npm packages	Название и версия каждой, с расширениями VS Code и пакетами npm
+Name, folder, size and number of files of each item. Passwords, keys and the Keys and access category never go.	Название, папка, размер и число файлов каждого пункта. Пароли, ключи и раздел «Ключи и доступы» не отправляются никогда.
+Name, folder, size, date and the app's reason for {0} items. No file contents.	Имя, папка, размер, дата и причина от приложения, элементов: {0}. Без содержимого файлов.
+No account connected, so nothing syncs: {0}.	Аккаунт не подключён, поэтому ничего не синхронизируется: {0}.
+No record of when it was last opened. Leaves through the official uninstaller	Неизвестно, когда открывали. Удаляется официальным деинсталлятором
+Node packages (npm install brings them back)	Пакеты Node (npm install вернёт их)
+None from the list is installed.	Ничего из списка не установлено.
+None starts by itself.	Ничего не запускается само.
+Not everything was restored	Восстановлено не всё
+Nothing half-done was used.	Ничего незавершённого не использовано.
+Nothing has changed yet. Tick what you want and apply.	Пока ничего не изменено. Отметьте нужное и примените.
+Nothing has touched them for more than {0} days	Их не трогали больше {0} дн.
+Nothing here.	Здесь пусто.
+Nothing newer for what is connected to this PC.	Для подключённого к этому ПК ничего новее нет.
+Nothing was deleted	Ничего не удалено
+Old temporary files	Старые временные файлы
+On the way back, you choose whether to apply it. It may contain API keys kept in variables.	При возврате вы решите, применять ли это. Может содержать ключи API из переменных.
+Only one memory stick	Только одна планка памяти
+Only the ones for your account	Только из вашего аккаунта
+Only what is safe and reversible: untick and apply to undo. Defender, Windows Update and the Store stay intact.	Только безопасное и обратимое: снимите отметку и примените, чтобы отменить. Defender, Windows Update и Store не затронуты.
+Only {0} free on this disk.	На этом диске свободно только {0}.
+Only {0} free. It may fit once compressed, but it is risky.	Свободно только {0}. После сжатия может поместиться, но это риск.
+Open	Открыть
+Open backup	Открыть копию
+Open each AI and check that the conversations show up. If it asks, sign in again.	Откройте каждый ИИ и проверьте, видны ли беседы. Если попросит, войдите снова.
+Open folder	Открыть папку
+Open in Explorer	Открыть в Проводнике
+Open session and settings	Открытый сеанс и настройки
+Open support	Открыть поддержку
+Open the official removal screen: {0} ({1})	Откроют официальное окно удаления: {0} ({1})
+Open the site	Открыть сайт
+OpenAI app data	Данные приложений OpenAI
+Opens a terminal and winget downloads each one from its official source.	Откроется терминал, и winget скачает каждую программу из официального источника.
+Opens a terminal, and winget downloads each one from the official source, along with extensions and npm packages. Accept the Windows prompts and come back here.	Откроется терминал, и winget скачает каждую программу из официального источника вместе с расширениями и пакетами npm. Подтвердите запросы Windows и вернитесь сюда.
+Optional diagnostic data	Необязательные диагностические данные
+Optional. Uses the one you already have installed, and you see first what will be sent.	По желанию. Используется уже установленный ИИ, и вы заранее видите, что будет отправлено.
+Orphan worktree: the main repository no longer knows it, so git cannot check it	Потерянный worktree: главный репозиторий его больше не знает, поэтому git не может его проверить
+Other agents	Другие агенты
+PATH, variables, scheduled tasks and startup programs	PATH, переменные, задания и автозапуск
+PATH, variables, tasks and startup. Only adds what is missing.	PATH, переменные, задания и автозапуск. Добавляет только недостающее.
+PCI Express at full power	PCI Express на полной мощности
+Password	Пароль
+Password ready.	Пароль готов.
+Per-account settings and screenshots	Настройки аккаунтов и скриншоты
+Performance	Производительность
+Personal files	Личные файлы
+Pictures	Изображения
+Portable programs that start with Windows	Портативные программы из автозапуска
+Power	Питание
+Preferences, shortcuts and add-ons	Настройки, горячие клавиши и дополнения
+Pressing Shift five times no longer pulls you out of the game. Takes effect at the next sign-in	Пять нажатий Shift больше не выбрасывают из игры. Действует со следующего входа
+Previous version of Windows	Предыдущая версия Windows
+Privacy	Конфиденциальность
+Profiles, settings and aliases	Профили, настройки и псевдонимы
+Program list	Список программ
+Programs	Программы
+Programs that start with Windows	Программы, запускаемые с Windows
+Project in use	Проект используется
+Projects	Проекты
+Python cache	Кэш Python
+Python environment	Окружение Python
+Reading the disks	Чтение дисков
+Reading the hardware and asking the official sources. It takes about 20 seconds.	Читаю оборудование и спрашиваю официальные источники. Около 20 секунд.
+Reapplying the look	Возвращаю оформление
+Recall	Recall
+Records of programs that crashed. Only useful to investigate the error	Записи о сбоях программ. Нужны только для поиска ошибки
+Recycle Bin	Корзина
+Recycle Bin ({0})	Корзина ({0})
+Recycle Bin emptied, no way back: {0} ({1})	Очистка корзины, без возврата: {0} ({1})
+Remove	Убрать
+Remove and apply	Удалить и применить
+Remove these apps?	Удалить эти приложения?
+Removes OneDrive and Microsoft 365 notices from folders	Убирает уведомления OneDrive и Microsoft 365 в папках
+Removes the news panel from the taskbar	Убирает панель новостей с панели задач
+Removes tips, Start ads and apps Windows downloads without asking	Убирает советы, рекламу в «Пуске» и приложения, которые Windows качает без спроса
+Repeat the password	Повторите пароль
+Resizable BAR is off	Resizable BAR выключен
+Restore	Восстановить
+Restore the look	Вернуть внешний вид
+Restore this last, with the programs already installed. Explorer restarts, and you can undo it. Icon and taskbar positions may change if the Windows version is different.	Восстанавливайте в последнюю очередь, когда программы уже установлены. Проводник перезапустится, это можно отменить. В другой версии Windows значки и панель могут встать иначе.
+Restored	Восстановлено
+Restoring {0}	Восстанавливаю: {0}
+Review	Проверить
+Review and save	Проверить и сохранить
+Right-click opens straight to every option	Правая кнопка сразу показывает все пункты
+Run `wsl --shutdown` before saving. On the way back, reconnect with `wsl --import-in-place`.	Перед сохранением выполните `wsl --shutdown`. При возврате подключите через `wsl --import-in-place`.
+Rust build	Сборка Rust
+Safe to delete	Можно удалить
+Save	Сохранить
+Save backup	Сохранить копию
+Saved on {0} (UTC), by user {1}	Сохранено {0} (UTC), пользователь {1}
+Saved, but the check failed: {0}. Do not format relying on this backup.	Копия записана, но проверка не прошла: {0}. Не форматируйте, полагаясь на неё.
+Saves and settings, without the games	Сохранения и настройки, без самих игр
+Saves only the list, not the installers. winget installs the noted version, or the current one if it is no longer available.	Сохраняется только список, без установщиков. winget поставит записанную версию или текущую, если той больше нет.
+Saving {0}	Сохраняю: {0}
+Scan again	Проверить заново
+Scan the disks	Сканировать диски
+Scenes, profiles and plugins	Сцены, профили и плагины
+Scheduled tasks: {0} in place.	Задания планировщика: {0} на месте.
+Search	Поиск
+Search Microsoft's catalog	Искать в каталоге Microsoft
+Search again	Искать снова
+Search for drivers	Искать драйверы
+Search shows only what is on this PC	Поиск показывает только то, что есть на ПК
+See exactly what will be sent	Посмотреть, что именно будет отправлено
+Send to {0}	Отправить в {0}
+Sends Microsoft only the minimum Windows requires	Отправляет Microsoft только обязательный минимум
+Sent to the Recycle Bin: {0}. That space only comes back when it is emptied.	Отправлено в корзину: {0}. Это место освободится только после её очистки.
+Sessions, history, skills and generated images	Сеансы, история, навыки и созданные изображения
+Settings	Настройки
+Settings and lists	Настройки и списки
+Settings and themes	Настройки и темы
+Settings of other programs	Настройки других программ
+Settings, shortcuts, snippets and local history	Настройки, горячие клавиши, сниппеты и локальная история
+Show	Показать
+Show file extensions	Показывать расширения файлов
+Shutting down really shuts down, so drivers start clean. Turning on takes a few seconds more	Выключение действительно выключает, и драйверы стартуют начисто. Включение на пару секунд дольше
+Sign in to each profile's account to get the passwords back: {0}.	Войдите в аккаунт каждого профиля, чтобы вернуть пароли: {0}.
+Sign in to your accounts	Войти в аккаунты
+Sign out and back in to complete the look. Taskbar icons only open once the programs are installed.	Выйдите из системы и войдите снова, чтобы оформление применилось полностью. Значки на панели заработают после установки программ.
+Skins, layouts and settings	Скины, макеты и настройки
+Start of {0}	Начало файла {0}
+Steadier 1% lows, but less protection against malicious drivers. Some anti-cheats require it on. Needs a restart	Стабильнее 1% low, но слабее защита от вредоносных драйверов. Некоторые античиты её требуют. Нужна перезагрузка
+Step by step	Пошагово
+Stopping	Останавливаю
+Stops Windows from storing captures of your screen	Не даёт Windows хранить снимки вашего экрана
+Stops apps from using your profile for ads	Не даёт приложениям использовать ваш профиль для рекламы
+Suggest it again	Предлагать снова
+Suggestions and self-installed apps	Советы и самовольно установленные приложения
+Takes a minute or two on full disks.	На заполненных дисках займёт одну-две минуты.
+Takes effect on the next scan.	Начнёт действовать со следующего сканирования.
+Temporary files	Временные файлы
+Temporary files with a git repository	Временные файлы с git-репозиторием
+Terminal and app sessions and settings	Сеансы и настройки терминала и приложения
+Terminal keys and logins	Ключи и входы терминала
+Terminal, SSH and cloud logins	Входы терминала, SSH и облака
+Terraform plugins (terraform init brings them back)	Плагины Terraform (terraform init вернёт их)
+That file usually holds a password or key, so I will not send it.	В таком файле обычно лежат пароли или ключи, поэтому я его не отправлю.
+The AI did not answer within 3 minutes.	ИИ не ответил за 3 минуты.
+The AI said: {0}	ИИ ответил: {0}
+The Git project {0} has no copy on the internet. If it is not saved, it is lost.	У проекта Git {0} нет копии в интернете. Без сохранения он пропадёт.
+The WSL disk is still on this PC. Install WSL and run:	Диск WSL остался на ПК. Установите WSL и выполните:
+The address is not the maker's, so nothing was downloaded.	Адрес не принадлежит производителю, поэтому ничего не скачано.
+The backup belongs to the user {0}, and this one is called {1}. AI conversations are tied to the folder path: for them to show up, use a user with the same name.	Копия принадлежит пользователю {0}, а этот называется {1}. Беседы ИИ привязаны к пути папки: чтобы они появились, нужен пользователь с тем же именем.
+The backup did not finish	Копирование не завершено
+The connected monitors are not the same as in the backup, so I left their position alone.	Подключены не те мониторы, что были в копии, поэтому их расположение не изменено.
+The download did not finish. Check the internet and try again.	Загрузка не завершилась. Проверьте интернет и попробуйте снова.
+The entire Linux system	Вся система Linux
+The executables you downloaded and kept in a folder	Программы, которые вы скачали и держите в папке
+The file does not have the maker's signature, so I deleted it.	У файла нет подписи производителя, поэтому я его удалил.
+The file does not have the maker's signature, so I did not open it.	У файла нет подписи производителя, поэтому я его не открыл.
+The full list appears in Restore.	Полный список есть в разделе «Восстановить».
+The graphics card and the SSD do not have to wake up in the middle of the action	Видеокарте и SSD не нужно просыпаться в разгар игры
+The hosts file had {0} addresses that are missing here. Add them only if you recognize them:	В файле hosts было адресов, которых здесь нет: {0}. Добавляйте, только если они вам знакомы:
+The install folder has projects of yours inside, and the uninstaller may take everything with it	В папке установки лежат ваши проекты, и деинсталлятор может удалить всё вместе с ними
+The look came back as files, but it was not applied: {0}	Оформление вернулось в виде файлов, но не применено: {0}
+The maker's page has what was made for this exact model	На странице производителя есть всё именно для этой модели
+The pointer always moves in proportion to your hand. Takes effect at the next sign-in	Указатель всегда движется пропорционально руке. Сработает при следующем входе
+The program rebuilds it on its own when needed	Программа создаст это сама, когда понадобится
+The rest of the folder	Остальное в папке
+The two passwords do not match yet.	Пароли пока не совпадают.
+The whole folder	Вся папка
+The {0} one. Choose the highest rate in Advanced display.	Тот, что {0}. Выберите наибольшую частоту в дополнительных параметрах дисплея.
+The {0}x{1} monitor at {2} Hz did not accept the saved configuration. Is the video driver installed?	Монитор {0}x{1} на {2} Гц не принял сохранённые настройки. Установлен ли видеодрайвер?
+These did not answer: {0}. Check the internet and search again.	Не ответили: {0}. Проверьте интернет и повторите поиск.
+These do not start with Windows yet, because the program is not installed: {0}.	Пока не запускаются с Windows, потому что программа не установлена: {0}.
+These tasks need an administrator or another program. Import them in Task Scheduler: {0}.	Этим задачам нужен администратор или другая программа. Импортируйте их в Планировщике заданий: {0}.
+This PC has no Windows license stored on the motherboard. Check that you have a key or a digital license before formatting.	В материнской плате этого ПК нет лицензии Windows. Перед форматированием убедитесь, что у вас есть ключ или цифровая лицензия.
+This Windows does not have winget yet. Open the Microsoft Store, update App Installer and try again.	В этой Windows ещё нет winget. Откройте Microsoft Store, обновите «Установщик приложений» и попробуйте снова.
+This Windows is older than the backup. The step by step is for after you reinstall.	Эта Windows старше копии. Пошаговый режим нужен после форматирования.
+This item cannot be deleted from here.	Этот элемент нельзя удалить отсюда.
+This place is on the Windows disk and disappears when you format. Use it only for testing.	Это место на диске с Windows и исчезнет при форматировании. Годится только для проверки.
+This program can open files on the PC by itself, and it cannot be blocked from here. If that bothers you, use Claude Code or Codex.	Эта программа может сама открывать файлы на ПК, и отсюда это не запретить. Если это мешает, используйте Claude Code или Codex.
+Tick everything safe	Отметить всё безопасное
+Tick the ones that should stop starting by themselves. They stay installed, and unticking brings them back.	Отметьте те, что не должны запускаться сами. Они останутся установленными, снятие отметки вернёт их.
+Tick to remove. They all come back through the Microsoft Store, but data stored in them is lost.	Отметьте, что удалить. Всё можно вернуть из Microsoft Store, но данные внутри приложений пропадут.
+Tick what it suggested	Отметить, как советует ИИ
+Tips on the lock screen	Советы на экране блокировки
+To bring the look back, the taskbar disappears for a few seconds.	При возврате оформления панель задач исчезнет на несколько секунд.
+To reinstall everything at once later	Чтобы потом установить всё разом
+To send straight to the cloud, set up rclone. Or choose your Google Drive folder.	Чтобы отправлять прямо в облако, настройте rclone. Или выберите папку Google Drive.
+Too big for the Recycle Bin: {0}	Не помещаются в корзину: {0}
+Tune Windows	Настроить Windows
+Turn off Fast startup	Отключить быстрый запуск
+Turn off Memory integrity	Отключить целостность памяти
+Turn off background game recording	Отключить фоновую запись игр
+Turn off mouse acceleration	Отключить ускорение мыши
+Turn off the Sticky Keys shortcut	Отключить сочетание залипания клавиш
+Turn on Game Mode	Включить игровой режим
+Turn on XMP or EXPO in the BIOS. It weighs heavily on 1% lows.	Включите XMP или EXPO в BIOS. Сильно влияет на 1% low.
+Turn on hardware GPU scheduling	Включить аппаратное планирование GPU
+Turning off services, network tweaks, timers and process priority: they promise a lot, usually deliver little and can break things. The native NVMe driver from Windows Server also stays out: there are reports of safe mode failing to start.	Отключение служб, сетевые твики, таймеры и приоритет процессов: обещают много, обычно дают мало и могут что-то сломать. Родной драйвер NVMe из Windows Server тоже не включён: есть сообщения, что безопасный режим не запускается.
+Turns off Game Bar capture. Keep it if you record with it	Отключает запись Game Bar. Оставьте, если записываете через неё
+Turns the feature on, required by DLSS frame generation. Needs a restart	Включает функцию, нужную для генерации кадров DLSS. Требует перезагрузки
+Two equal sticks double the bandwidth, and games feel it.	Две одинаковые планки удваивают пропускную способность, и игры это чувствуют.
+USB ports always awake	USB-порты всегда активны
+Undo the look	Отменить оформление
+Undoing the look	Отменяю оформление
+Unity Library (Unity rebuilds it when opened)	Library Unity (Unity создаст заново при открытии)
+Unity temporary files	Временные файлы Unity
+Unreal intermediates	Промежуточные файлы Unreal
+Untick all	Снять отметки
+Uploading updates to other PCs	Раздача обновлений другим ПК
+Use at least {0} characters.	Нужно не меньше {0} символов.
+Use it here anyway	Всё равно использовать здесь
+Variables and PATH: {0} updated.	Переменные и PATH: обновлено {0}.
+Videos	Видео
+Virtual machine or WSL disk. If you no longer use it, remove it through WSL, Hyper-V or VMware	Диск виртуальной машины или WSL. Если не нужен, удалите его через WSL, Hyper-V или VMware
+WSL stays on the other disk, but the new Windows does not know it. Reconnect with `wsl --import-in-place`: {0}.	WSL останется на другом диске, но новая Windows о нём не знает. Подключите снова через `wsl --import-in-place`: {0}.
+Wallpaper, icon positions, taskbar, Start, colors, cursor and monitors	Обои, расположение значков, панель, «Пуск», цвета, курсор и мониторы
+Wallpaper, icons, taskbar and monitors. The taskbar disappears for a few seconds, and you can undo it.	Обои, значки, панель и мониторы. Панель задач исчезнет на несколько секунд, всё можно отменить.
+Web build cache	Кэш веб-сборки
+What came back is not repeated: fix what is listed below and continue the step.	Возвращённое не повторяется: устраните проблемы ниже и продолжите шаг.
+What can't be left behind?	Что нельзя оставить?
+What is taking up space?	Что занимает место?
+What it will see	Что он увидит
+What no backup brings back on its own.	То, что ни одна копия сама не вернёт.
+What was left out on purpose	Что не вошло намеренно
+What weighs the most, and only you can change	Самое весомое, и изменить можете только вы
+Whatever already exists there is renamed, never deleted. Close the programs first.	То, что уже есть на месте, переименуется, но не удалится. Сначала закройте программы.
+Where is the backup?	Где лежит копия?
+Widgets and news	Виджеты и новости
+Window managers and bars	Оконные менеджеры и панели
+Window zones, shortcuts and settings	Зоны окон, горячие клавиши и настройки
+Windows Update did not install everything (code {0}). Try again in Windows Settings.	Windows Update установил не всё (код {0}). Повторите в параметрах Windows.
+Windows Update downloads	Загрузки Центра обновления Windows
+Windows Update is downloading and installing. It may take a few minutes.	Windows Update скачивает и устанавливает. Это может занять несколько минут.
+Windows asks for permission once and creates a restore point first, if that is turned on.	Windows один раз спросит разрешение и сначала создаст точку восстановления, если это включено.
+Windows could not open it, or you cancelled	Windows не смогла открыть, или вы отменили
+Windows did not grant administrator permission, so nothing changed.	Windows не дала прав администратора, поэтому ничего не изменилось.
+Windows itself is the one that cleans this safely	Безопасно это очищает только сама Windows
+Windows look	Оформление Windows
+Windows returned the error {0}	Windows вернула ошибку {0}
+Windows settings	Настройки Windows
+Windows temporary files	Временные файлы Windows
+Without a driver	Без драйвера
+Worktree in use	Worktree используется
+Worktree locked on purpose (git worktree lock)	Worktree заблокирован намеренно (git worktree lock)
+Worktree with a broken .git file, so git cannot check it	Worktree с повреждённым файлом .git, поэтому git не может его проверить
+You can test it in a separate folder before formatting, without touching anything on the PC.	До форматирования можно проверить всё в отдельной папке, ничего не меняя на ПК.
+You chose to keep it on {0}	Вы решили оставить это {0}
+You passed on it {0} times, so I stopped suggesting it on {1}	Вы пропустили это {0} раз(а), поэтому с {1} я это не предлагаю
+Your PC at full speed	Ваш ПК на полной скорости
+Your Ryzen X3D has two groups of cores, and AMD recommends Balanced so games stay on the one with more cache.	У вашего Ryzen X3D две группы ядер, и AMD рекомендует сбалансированный план, чтобы игры работали на той, где больше кэша.
+Your folders on the Windows disk	Ваши папки на диске Windows
+Your upload stops serving updates to the internet	Ваш канал больше не раздаёт обновления в интернет
+a backup with this name already exists, try again in a second	копия с таким именем уже есть, попробуйте через секунду
+already like this	уже так
+and {0} more	и ещё {0}
+cancelled	отменено
+changed or failed while copying	изменился или не прочитался при копировании
+changed since the scan, so I can no longer be sure it can be generated again	изменилось после сканирования, и нельзя гарантировать, что это создастся заново
+changed since the scan: {0}	изменилось после сканирования: {0}
+commits outside any branch: {0}	коммиты вне веток: {0}
+copied while the program was open, may be incomplete	скопирован при открытой программе, может быть неполным
+could not check the path: {0}	не удалось проверить путь: {0}
+could not copy all the taskbar icons	не удалось скопировать все значки панели
+could not copy the Start menu	не удалось скопировать меню «Пуск»
+could not copy the wallpaper	не удалось скопировать обои
+could not generate: {0}	не удалось создать: {0}
+could not open	не открыто
+could not open {0}: {1}	не удалось открыть {0}: {1}
+could not reconnect folder {0} to {1}	не удалось снова связать папку {0} с {1}
+could not save what you chose to keep: {0}	не удалось сохранить ваш выбор: {0}
+dangerous path inside the backup	опасный путь внутри копии
+deleted only part of it. The rest is in {0} ({1})	удалено частично. Остальное в {0} ({1})
+does not fit in the Recycle Bin. Tick the option to delete for good to remove it	не помещается в корзину. Отметьте удаление навсегда, чтобы убрать
+done	готово
+exists only in the cloud	есть только в облаке
+failed without saying why	сбой без объяснения причины
+files that git ignores and that won't come back: {0}	файлы, которые git игнорирует и которые не вернуть: {0}
+has an Unwipe backup inside	внутри есть копия Unwipe
+in use by a program, or no permission. Nothing was deleted	занято программой или нет прав. Ничего не удалено
+is a protected folder (credentials, AIs or Windows)	это защищённая папка (учётные данные, ИИ или Windows)
+is a shortcut to another folder, I did not follow it	это ссылка на другую папку, я по ней не пошёл
+is a shortcut to another place	это ссылка на другое место
+is a system or personal folder, or has one inside	это системная или личная папка, или она есть внутри
+is a whole disk or a network folder	это целый диск или сетевая папка
+is the folder this app is running from	это папка, из которой запущено приложение
+list	список
+maker not on my list	производителя нет в моём списке
+needs administrator	нужен администратор
+no longer exists	уже не существует
+no remote, exists only on this PC	нет удалённого репозитория, есть только на этом ПК
+open in another program	открыт в другой программе
+other caches	другие кэши
+part {0} is damaged or incomplete	часть {0} повреждена или неполна
+stashes: {0}	сохранённые stash: {0}
+the Recycle Bin did not take {0}	корзина не приняла {0}
+the Recycle Bin refused: {0}	корзина отказала: {0}
+the folder is gone, but the record stayed. Run `git worktree prune` in the main repository	папка удалена, но запись осталась. Выполните `git worktree prune` в главном репозитории
+the key file is damaged	файл ключа повреждён
+the look file is damaged	файл оформления повреждён
+the manifest is damaged	манифест повреждён
+the manifest points outside the backup	манифест указывает за пределы копии
+the password is too short	пароль слишком короткий
+the program list is not in this backup	в этой копии нет списка программ
+the settings file is damaged	файл настроек повреждён
+this backup was made by a newer version of the app	эта копия создана более новой версией приложения
+this item is protected	этот элемент защищён
+today	сегодня
+uncommitted files: {0}	файлы без коммита: {0}
+unexpected error, stopped at this item	неожиданная ошибка, остановка на этом элементе
+unexpected file type in the backup	неожиданный тип файла в копии
+unknown	неизвестно когда
+unknown item inside the backup	неизвестный элемент внутри копии
+unmerged branch, but already pushed to the remote	ветка не слита, но уже отправлена на сервер
+unmerged branch, unpushed commits: {0}	ветка не слита, коммиты без push: {0}
+unpushed commits: {0}	коммиты без push: {0}
+up to date	актуально
+wrong password	неверный пароль
+yesterday	вчера
+{0} Git projects here have no copy on the internet, such as {1}. If they are not saved, they are lost.	Проектов Git без копии в интернете: {0}, например {1}. Без сохранения они пропадут.
+{0} already existed and became {1}	{0} уже существовал и теперь называется {1}
+{0} already exists	{0} уже существует
+{0} browsers	Браузеры {0}
+{0} cache	Кэш {0}
+{0} changes to apply	Изменений к применению: {0}
+{0} days ago	{0} дн. назад
+{0} did not return an answer I understand. Open it once and check that you are signed in.	{0} не дал понятного ответа. Откройте его один раз и проверьте, выполнен ли вход.
+{0} does not match what was saved	{0} не совпадает с сохранённым
+{0} files were left out	Не вошло файлов: {0}
+{0} files, {1}. I only read names, sizes and dates.	Файлов: {0}, {1}. Читаю только имена, размеры и даты.
+{0} free	свободно {0}
+{0} free of {1}	{0} свободно из {1}
+{0} is in use. Close the program and try again ({1})	{0} используется. Закройте программу и попробуйте снова ({1})
+{0} is looking at the list	{0} изучает список
+{0} items	Элементов: {0}
+{0} items in {1}	Элементов: {0}, в {1}
+{0} items ticked	Отмечено элементов: {0}
+{0} items ticked, out of {1} found	Отмечено пунктов: {0}, всего найдено {1}
+{0} items, {1}	Элементов: {0}, {1}
+{0} items. Emptying it removes the chance to undo	Элементов: {0}. После очистки отменить не получится
+{0} items. Nothing was thrown away in the last 30 days	Элементов: {0}. За последние 30 дней ничего не выбрасывали
+{0} locks passwords and logins to this Windows, and they will not open on the new one. Sometimes extensions are turned off too. Sync the account or export the passwords before formatting.	{0} привязывает пароли и входы к этой Windows, в новой они не откроются. Иногда отключаются и расширения. Перед форматированием включите синхронизацию или экспортируйте пароли.
+{0} look settings were not applied.	Не применено настроек оформления: {0}.
+{0} missing. Install the ones you still use from here:	Не хватает: {0}. Установите отсюда то, чем ещё пользуетесь:
+{0} models	Модели {0}
+{0} months ago	{0} мес. назад
+{0} of {1}	{0} из {1}
+{0} of {1} stayed, in use by a program	{0} из {1} остались, заняты программой
+{0} of {1} ticked	Отмечено {0} из {1}
+{0} profiles: favorites, history and extensions	Профилей: {0}. Закладки, история и расширения
+{0} removed here so far, in {1} items.	Здесь уже удалено {0}, элементов: {1}.
+{0} system folders were left out for lack of permission. That is normal.	Системных папок пропущено из-за прав: {0}. Это нормально.
+{0} warnings	Предупреждений: {0}
+{0} would take {1} of {2} items. The reason is shown in each one.	{0} взял бы {1} из {2}. Причина указана в каждом пункте.
+{0} years ago	{0} г. назад
+{0}'s official tool finds out what is missing and installs it	Официальный инструмент {0} находит недостающее и устанавливает
+{0}, the latest one	{0}, последняя версия
+{0}. Nothing was deleted	{0}. Ничего не удалено
+{0}. The project is idle	{0}. Проект неактивен
+{0}. The project is idle, but I can't be sure everything can be downloaded again	{0}. Проект неактивен, но нет гарантии, что всё можно скачать снова
+{0}. The project is in use	{0}. Проект используется
+{0}. While open they lock files, and whatever cannot be read is left out.	{0}. Пока они открыты, файлы заняты, и то, что не прочитается, не войдёт в копию.
+{0}: I opened the removal screen. Finish there and scan again.	{0}: открыто окно удаления. Завершите там и просканируйте снова.

@@ -1,0 +1,574 @@
+1 warning	注意 1 件
+A quieter Windows	もっと静かな Windows
+AI: delete	AI: 削除
+AI: keep	AI: 残す
+AI: leave	AI：残す
+AI: take	AI：持っていく
+AMD chipset	AMDチップセット
+About the ticked items or, if none, the largest ones in this list.	選択した項目について。選択がなければ、この一覧の大きい順に聞きます。
+Add folder	フォルダーを追加
+Add to hosts	hosts に追加
+Added by you	自分で追加
+Ads in File Explorer	エクスプローラーの広告
+Advertising	広告
+Advertising ID	広告 ID
+Almost there	あと少しです
+Also show the contents of a file	ファイルの中身も見せる
+Also tick Windows look: it is what registers the fonts again.	「Windows の外観」も選んでください。フォントを再登録します。
+Anyone with the backup and the password can enter your accounts. Use a strong password.	バックアップとパスワードを持つ人は、あなたのアカウントに入れます。強いパスワードにしてください。
+App sessions and settings	アプリのセッションと設定
+AppData folders the app does not know, up to 300 MB each	このアプリが知らない AppData フォルダー（各 300 MB まで）
+Applies to your account. Anything saved inside them is deleted too.	あなたのアカウントが対象です。中に保存されたものも一緒に消えます。
+Apply	適用
+Apply Windows settings	Windows の設定を適用
+Apply the Windows settings	Windows の設定を適用
+Applying Windows settings	Windows の設定を適用中
+Apps that came along	最初から入っているアプリ
+Artificial intelligence	人工知能
+Ask an AI for its opinion	AI に意見を聞く
+Avoids mouse, keyboard and headset hiccups from ports going to sleep	ポートの休止によるマウス、キーボード、ヘッドセットの途切れを防ぎます
+BIOS, sound, network and the rest	BIOS、サウンド、ネットワークなど
+Back	戻る
+Backup made by Unwipe	Unwipe が作ったバックアップ
+Backup password	バックアップのパスワード
+Backup saved	バックアップを保存しました
+Backup with a problem	バックアップに問題があります
+Bar, islands and shell settings	バー、アイランド、シェルの設定
+Before saving	保存する前に
+Bring back	戻す
+Bring the files back	ファイルを戻す
+Bring your things back	あなたのものを取り戻す
+Browsers	ブラウザー
+Builds and output	ビルドと出力
+Caches	キャッシュ
+Can be downloaded again, but it is a large download. Delete it if you don't use it	再ダウンロードできますが、サイズが大きめです。使わないなら削除してください
+Can be generated again	再生成できるもの
+Cancel	キャンセル
+Cancelled	キャンセルしました
+Cargo git checkouts	Cargo の git チェックアウト
+Cargo packages	Cargo のパッケージ
+Changing Windows	Windows を変更中
+Chats and settings, without the models	会話と設定（モデルは除く）
+Chats are tied to the path of each project. On the new Windows, create the user with the same name ({0}) and keep the projects in the same folders.	会話は各プロジェクトのパスに結び付いています。新しい Windows では同じ名前（{0}）のユーザーを作り、プロジェクトを同じフォルダーに置いてください。
+Chats, memory and settings	会話、メモリ、設定
+Chats, memory, skills and settings	会話、メモリ、スキル、設定
+Chats, memory, skills, plugins and settings of every account	全アカウントの会話、メモリ、スキル、プラグイン、設定
+Chats, rules and settings	会話、ルール、設定
+Check again	もう一度確認
+Check what is missing	足りないものを確認
+Checking projects and worktrees in git	プロジェクトと worktree を git で確認中
+Checking the warnings	注意点を確認中
+Checking what is installed	インストール済みのものを確認中
+Checking {0}	{0} を確認中
+Choose folder	フォルダーを選ぶ
+Choose items	項目を選ぶ
+Choose where to keep it	保存先を選ぶ
+Cleanup	クリーンアップ
+Cleanup done	整理が終わりました
+Click a step to review it or run it again.	手順をクリックすると、見直しややり直しができます。
+Clock and fan profiles	クロックとファンのプロファイル
+Close the program first, or part of the cache will stay.	先にプログラムを閉じてください。開いたままだとキャッシュの一部が残ります。
+Close these before restoring: {0}.	復元の前に閉じてください：{0}。
+Close these programs	これらのプログラムを閉じてください
+Closes a frozen program with a right-click	固まったプログラムを右クリックで閉じます
+Cloud {0}	クラウド {0}
+Collapse	折りたたむ
+Conversations, browsers, program settings and folders go back to their places. Anything already there is renamed, never deleted.	会話、ブラウザー、プログラムの設定、フォルダーが元の場所に戻ります。すでにあるものは名前を変えて残し、削除しません。
+Copilot CLI, Continue, Aider and shared skills	Copilot CLI、Continue、Aider、共有スキル
+Copy	コピー
+Crash reports	クラッシュ レポート
+Create the backup password	バックアップのパスワードを作成
+Created right at the root of the disk	ディスク直下に作成されたもの
+Data from a program I don't recognize. Check whose it is first	見覚えのないプログラムのデータです。先に持ち主を確認してください
+Days without changes before a project counts as idle	何日変更がなければ休止中のプロジェクトとみなすか
+Delete	削除
+Delete these for good, with no way back	これらを完全に削除する (元に戻せません)
+Delete these items?	これらを削除しますか?
+Delete ticked	選択したものを削除
+Deleted on {0} and already back, so the project is still in use	{0} に削除しましたが復活したので、まだ使われているプロジェクトです
+Deleting empties the Recycle Bin, with no way back.	削除するとごみ箱を空にします。元に戻せません。
+Deleting opens the official removal screen.	削除すると公式の削除画面を開きます。
+Deleting removes it for good, without going through the Recycle Bin.	削除するとごみ箱を通らず完全に消えます。
+Deleting removes the folder for good and git forgets the worktree. The branch stays.	削除するとフォルダーは完全に消え、git は worktree を忘れます。ブランチは残ります。
+Deleting sends it to the Recycle Bin. The space only comes back when the bin is emptied.	削除するとごみ箱に入ります。空にするまで容量は戻りません。
+Deleting {0}	{0} を削除中
+Desktop	デスクトップ
+Desktop, taskbar, monitors and colors just as they are	デスクトップ、バー、モニター、色をそのまま
+Device Windows does not recognize	Windowsが認識できないデバイス
+DirectX 10 and 11 games in borderless get the latency of full screen	ボーダーレスのDirectX 10/11ゲームが全画面並みの遅延になります
+Dismiss	閉じる
+Do it again	やり直す
+Documents	ドキュメント
+Don't touch	触らない
+Done	完了
+Done. Go back to Unwipe to check what is missing.	完了しました。Unwipe に戻って足りないものを確認してください。
+Done. Some settings only show after a restart.	完了しました。一部の設定は再起動後に反映されます。
+Download	ダウンロード
+Downloaded, and the signature is the maker's. The installer opens and you choose the options.	ダウンロード済みで、署名はメーカーのものです。インストーラーが開くので、オプションを選んでください。
+Downloads	ダウンロード
+Drivers	ドライバー
+Drivers from the source	公式から直接入手するドライバー
+During setup, delete only the Windows partition ({0}). The other disks appear in the same list.	インストール時は Windows のパーティション（{0}）だけを削除してください。他のディスクも同じ一覧に出ます。
+Each block is worth {0}. Lit goes into the backup, dim stays behind.	1 ブロックは {0} です。明るいものは保存され、暗いものは残されます。
+Each part was checked on upload. Before formatting, test the return in Restore.	各パートはアップロード時に確認済みです。初期化の前に「復元」で試してください。
+Edge no longer starts with Windows or keeps running after you close it	Edge は Windows と一緒に起動せず、閉じた後も残りません
+Edge running hidden	Edge の裏での動作
+Editor preferences	エディターの環境設定
+End task from the taskbar	タスクバーからタスクを終了
+Entire profiles: favorites, history and extensions	プロファイル全体：お気に入り、履歴、拡張機能
+Every part matches what was saved.	すべてのパートが保存時と一致しています。
+Everything	すべて
+Everything here is already on the main branch.	ここの内容はすべてメイン ブランチにあります。
+Everything is back	すべて戻りました
+Everything is encrypted. Keep the password away from this PC: without it nobody opens the backup, not even you.	すべて暗号化されます。パスワードはこの PC の外に保管してください。なければ、あなた自身も開けません。
+Extra free space: {0}	増えた空き容量: {0}
+Favorites, history and extensions	お気に入り、履歴、拡張機能
+Favorites, history, extensions and saved passwords	お気に入り、履歴、拡張機能、保存したパスワード
+File Explorer and taskbar	エクスプローラーとタスクバー
+Folder, hard drive or USB stick	フォルダー、HDD、USB メモリ
+Fonts you installed	自分で入れたフォント
+For those who play competitively and want everything the PC can give. Everything here can be undone.	競技プレイヤーや、PCの力をすべて引き出したい人向け。ここの変更はすべて元に戻せます。
+Free up space	空き容量を増やす
+From Windows Update	Windows Updateから
+From Windows and your programs	Windows とお使いのプログラムのもの
+From the maker	メーカーから
+Full context menu	完全な右クリック メニュー
+Game saves	ゲームのセーブ
+Games	ゲーム
+Games: less input lag, steadier 1% lows	ゲーム：入力遅延を減らし、1% lowを安定
+Git did not respond. Check first	git が応答しませんでした。先に確認してください
+Go to the Recycle Bin: {0} ({1})	ごみ箱に入る: {0} ({1})
+Godot cache	Godot のキャッシュ
+Gone for good, no way back: {0} ({1})	完全に消える (元に戻せません): {0} ({1})
+Gradle cache	Gradle のキャッシュ
+Has a program inside, with no registered uninstaller	中にプログラムがありますが、アンインストーラーの登録がありません
+Has other projects inside ({0}). Look at them one by one	中にほかのプロジェクトがあります ({0})。1 つずつ確認してください
+Helps you spot an .exe disguised as a document	文書に見せかけた .exe に気づきやすくなります
+High performance	高パフォーマンス
+High performance keeps the CPU from slowing down between frames. On a laptop, use it plugged in.	高パフォーマンスはフレーム間のCPU減速を防ぎます。ノートPCでは電源に接続して使ってください。
+Holds back updates and background work while you play	プレイ中は更新やバックグラウンド作業を抑えます
+I could not change the wallpaper. The image is in the restored folder.	壁紙を変更できませんでした。画像は復元したフォルダーにあります。
+I could not remove: {0}.	削除できませんでした：{0}。
+I did not find Claude Code, Codex, Antigravity or OpenCode on this PC. Install one, sign in and try again.	この PC に Claude Code、Codex、Antigravity、OpenCode が見つかりません。どれかを入れてログインし、もう一度お試しください。
+I did not find a complete backup here. Choose the folder that contains Unwipe and the date.	ここに完全なバックアップはありません。名前に Unwipe と日付を含むフォルダーを選んでください。
+I did not find rclone on this PC	この PC に rclone が見つかりません
+I did not find that AI on this PC.	この PC にその AI は見つかりません。
+I do not know where this goes on this PC	この PC のどこに戻すか分かりません
+I look at the whole disks and tell you what can go and why: caches, builds, idle projects, programs and large files. Nothing goes without your confirmation.	ディスク全体を見て、何をなぜ消せるかを示します。キャッシュ、ビルド、休止中のプロジェクト、プログラム、大きなファイルが対象です。確認なしには何も消しません。
+I look only in Windows Update and on the makers' sites. They receive the models of your parts, and nothing is installed without your click.	Windows Updateとメーカーのサイトだけを調べます。送られるのは部品の型番で、クリックなしに何もインストールしません。
+I reopened the whole backup with your password, and everything matches.	あなたのパスワードで全体を開き直し、すべて一致しました。
+Idle download	放置されたダウンロード
+Idle in the temp folder, but with a repository inside. Check that it isn't your work	一時フォルダーで放置されていますが、中にリポジトリがあります。自分の作業でないか確認してください
+Idle project without git. This may be the only copy	git のない休止中のプロジェクト。唯一のコピーかもしれません
+Idle project, but it has {0}	休止中のプロジェクトですが、残りがあります: {0}
+Idle project. The commits are on the remote and it can be cloned again	休止中のプロジェクト。コミットはリモートにあり、もう一度クローンできます
+Idle worktree, already merged and with nothing pending	休止中の worktree。マージ済みで残りはありません
+Idle worktree, but it has {0}	休止中の worktree ですが、残りがあります: {0}
+If the card and the motherboard support it, turn on Above 4G Decoding and Resizable BAR in the BIOS.	グラフィックカードとマザーボードが対応していれば、BIOSでAbove 4G DecodingとResizable BARをオンにします。
+Ignored by git. Usually a build or render, check first	git が無視しています。多くはビルドかレンダーです。先に確認してください
+Ignored by git: {0}	git が無視: {0}
+In a separate folder, for testing	別のフォルダーへ（テスト用）
+In the background	バックグラウンド
+In the original place	元の場所へ
+Install	インストール
+Install Windhawk first. Some settings live in the system registry and are not saved.	先に Windhawk を入れてください。設定の一部はシステムのレジストリにあり、保存されません。
+Install my programs	自分のプログラムを入れる
+Install the programs	プログラムをインストール
+Install {0}	{0}件をインストール
+Installed mods and settings	入れた Mod と設定
+Installed programs	入っているプログラム
+Installed.	インストールしました。
+Installed. Restart to finish.	インストールしました。再起動すると完了します。
+Installing in the terminal. Let it finish.	ターミナルでインストール中です。終わるまでお待ちください。
+Intel parts	Intelの部品
+Internet in Start search	スタート検索のインターネット結果
+It is in the kept folder {0}	残すと決めたフォルダー {0} の中にあります
+It is in the temp folder and idle, but the name looks chosen by a person. Check first	一時フォルダーで放置されていますが、人が付けた名前のようです。先に確認してください
+It only recommends: you do the picking. The question goes straight from this PC to your account at the chosen AI company.	AI は提案するだけで、選ぶのはあなたです。質問はこの PC から、選んだ AI 企業のあなたのアカウントへ直接送られます。
+Keep an eye on	気をつけること
+Keep and stop suggesting	残して今後は提案しない
+Keep everything in {0}	{0} の中をすべて残す
+Keep the backup until you have used the new Windows for a few days.	新しい Windows を数日使うまで、バックアップは残しておいてください。
+Keeps the picture and removes the promotional text	画像は残し、宣伝文を消します
+Kept	残すもの
+Keys and access	鍵とアクセス
+Large file	大きなファイル
+Large files	大きなファイル
+Large folder that is neither a project nor a known cache	プロジェクトでも既知のキャッシュでもない大きなフォルダー
+Large folders	大きなフォルダー
+Last used	最終使用
+Leaves through the official uninstaller	公式のアンインストーラーで削除します
+Left out, because it is recreated or downloaded again: {0}	再作成または再取得されるため、含めません：{0}
+List of vaults and settings. The notes stay in your folders	保管庫のリストと設定。ノートは元のフォルダーに残ります
+Look	外観
+Looking at caches, programs and games	キャッシュ、プログラム、ゲームを確認中
+Looking for large files and folders	大きなファイルとフォルダーを検索中
+Looking for programs and folders	プログラムとフォルダーを探しています
+Loose folders in {0}	{0} にある個別フォルダー
+Low latency in windowed games	ウィンドウ表示ゲームの低遅延化
+Main repository of other worktrees ({0}). Deleting it breaks them all	ほかの worktree の本体リポジトリ ({0})。消すとすべて壊れます
+Main repository: {0}	本体リポジトリ: {0}
+Mark as done	完了にする
+Measuring project builds	プロジェクトのビルドを計測中
+Measuring your personal files	個人ファイルを計測中
+Memory at {0} MT/s, but it reaches {1} MT/s	メモリは{0} MT/sですが、{1} MT/sまで出せます
+Memory database and pages	メモリのデータベースとページ
+Memory, chats and settings	メモリ、会話、設定
+Monitor at {0} Hz, but it reaches {1} Hz	モニターは{0} Hzですが、{1} Hzまで出せます
+Music	ミュージック
+Name and version of each one, with VS Code extensions and npm packages	それぞれの名前とバージョン、VS Code 拡張機能、npm パッケージ
+Name, folder, size and number of files of each item. Passwords, keys and the Keys and access category never go.	各項目の名前、フォルダー、サイズ、ファイル数。パスワード、鍵、「鍵とアクセス」の項目は決して送りません。
+Name, folder, size, date and the app's reason for {0} items. No file contents.	{0} 件の名前、フォルダー、サイズ、日付、アプリの判断理由。ファイルの中身は送りません。
+No account connected, so nothing syncs: {0}.	アカウントがつながっていないため、同期されません：{0}。
+No record of when it was last opened. Leaves through the official uninstaller	最後に開いた記録がありません。公式のアンインストーラーで削除します
+Node packages (npm install brings them back)	Node のパッケージ (npm install で戻ります)
+None from the list is installed.	リストのアプリは入っていません。
+None starts by itself.	自動で起動するものはありません。
+Not everything was restored	すべては復元できませんでした
+Nothing half-done was used.	途中のものは使われていません。
+Nothing has changed yet. Tick what you want and apply.	まだ何も変えていません。選んでから適用してください。
+Nothing has touched them for more than {0} days	{0} 日以上だれも触っていません
+Nothing here.	何もありません。
+Nothing newer for what is connected to this PC.	このPCに接続中のものに新しいドライバーはありません。
+Nothing was deleted	何も削除しませんでした
+Old temporary files	古い一時ファイル
+On the way back, you choose whether to apply it. It may contain API keys kept in variables.	戻すときに、適用するかどうかを選べます。変数に保存した API キーが含まれることがあります。
+Only one memory stick	メモリが1枚だけ
+Only the ones for your account	あなたのアカウントのものだけ
+Only what is safe and reversible: untick and apply to undo. Defender, Windows Update and the Store stay intact.	安全で元に戻せるものだけです。選択を外して適用すると戻ります。Defender、Windows Update、ストアはそのままです。
+Only {0} free on this disk.	このディスクの空きは {0} だけです。
+Only {0} free. It may fit once compressed, but it is risky.	空きは {0} だけです。圧縮すれば入るかもしれませんが、危険です。
+Open	開く
+Open backup	バックアップを開く
+Open each AI and check that the conversations show up. If it asks, sign in again.	各 AI を開き、会話が表示されるか確認してください。求められたらもう一度サインインします。
+Open folder	フォルダーを開く
+Open in Explorer	エクスプローラーで開く
+Open session and settings	開いているセッションと設定
+Open support	サポートを開く
+Open the official removal screen: {0} ({1})	公式の削除画面を開く: {0} ({1})
+Open the site	サイトを開く
+OpenAI app data	OpenAI アプリのデータ
+Opens a terminal and winget downloads each one from its official source.	ターミナルが開き、winget が公式の配布元から順に取得します。
+Opens a terminal, and winget downloads each one from the official source, along with extensions and npm packages. Accept the Windows prompts and come back here.	ターミナルが開き、winget が公式の配布元から拡張機能や npm パッケージとともにダウンロードします。Windows の確認を許可してから、ここに戻ってください。
+Optional diagnostic data	オプションの診断データ
+Optional. Uses the one you already have installed, and you see first what will be sent.	任意です。既に入っている AI を使い、送る内容は事前に見られます。
+Orphan worktree: the main repository no longer knows it, so git cannot check it	孤立した worktree。本体リポジトリが認識していないため、git で確認できません
+Other agents	その他のエージェント
+PATH, variables, scheduled tasks and startup programs	PATH、変数、スケジュール タスク、スタートアップ
+PATH, variables, tasks and startup. Only adds what is missing.	PATH、変数、タスク、スタートアップ。足りないものだけを加えます。
+PCI Express at full power	PCI Expressを常に全力で
+Password	パスワード
+Password ready.	パスワードの準備ができました。
+Per-account settings and screenshots	アカウント別の設定とスクリーンショット
+Performance	パフォーマンス
+Personal files	個人ファイル
+Pictures	ピクチャ
+Portable programs that start with Windows	Windows と一緒に起動するポータブル プログラム
+Power	電源
+Preferences, shortcuts and add-ons	環境設定、ショートカット、アドオン
+Pressing Shift five times no longer pulls you out of the game. Takes effect at the next sign-in	Shiftを5回押してもゲームから抜けません。次回サインインから有効
+Previous version of Windows	以前の Windows
+Privacy	プライバシー
+Profiles, settings and aliases	プロファイル、設定、エイリアス
+Program list	プログラムのリスト
+Programs	プログラム
+Programs that start with Windows	Windowsと一緒に起動するプログラム
+Project in use	使用中のプロジェクト
+Projects	プロジェクト
+Python cache	Python のキャッシュ
+Python environment	Python 環境
+Reading the disks	ディスクを読み取り中
+Reading the hardware and asking the official sources. It takes about 20 seconds.	ハードウェアを読み取り、公式の情報源に問い合わせています。約20秒かかります。
+Reapplying the look	外観を戻しています
+Recall	Recall
+Records of programs that crashed. Only useful to investigate the error	クラッシュしたプログラムの記録。原因を調べるときだけ役立ちます
+Recycle Bin	ごみ箱
+Recycle Bin ({0})	ごみ箱 ({0})
+Recycle Bin emptied, no way back: {0} ({1})	ごみ箱を空にする (元に戻せません): {0} ({1})
+Remove	外す
+Remove and apply	削除して適用
+Remove these apps?	これらのアプリを削除しますか？
+Removes OneDrive and Microsoft 365 notices from folders	フォルダー内の OneDrive と Microsoft 365 の通知をなくします
+Removes the news panel from the taskbar	タスクバーのニュース パネルをなくします
+Removes tips, Start ads and apps Windows downloads without asking	ヒント、スタートの広告、Windows が勝手に取得するアプリをなくします
+Repeat the password	パスワードをもう一度
+Resizable BAR is off	Resizable BARがオフです
+Restore	復元
+Restore the look	外観を戻す
+Restore this last, with the programs already installed. Explorer restarts, and you can undo it. Icon and taskbar positions may change if the Windows version is different.	プログラムを入れ終えてから、最後に復元してください。エクスプローラーが再起動しますが、元に戻せます。Windows のバージョンが違うと、アイコンやバーの位置が変わることがあります。
+Restored	復元しました
+Restoring {0}	{0} を復元中
+Review	要確認
+Review and save	確認して保存
+Right-click opens straight to every option	右クリックで最初から全項目が出ます
+Run `wsl --shutdown` before saving. On the way back, reconnect with `wsl --import-in-place`.	保存の前に `wsl --shutdown` を実行してください。戻すときは `wsl --import-in-place` でつなぎ直します。
+Rust build	Rust のビルド
+Safe to delete	削除できる
+Save	保存
+Save backup	バックアップを保存
+Saved on {0} (UTC), by user {1}	{0}（UTC）に保存、ユーザー {1}
+Saved, but the check failed: {0}. Do not format relying on this backup.	保存しましたが、確認に失敗しました：{0}。このバックアップを頼りに初期化しないでください。
+Saves and settings, without the games	セーブと設定（ゲーム本体は除く）
+Saves only the list, not the installers. winget installs the noted version, or the current one if it is no longer available.	保存するのはリストだけで、インストーラーは含みません。winget が記録したバージョンか、なければ最新版を入れます。
+Saving {0}	{0} を保存中
+Scan again	もう一度分析
+Scan the disks	ディスクをスキャン
+Scenes, profiles and plugins	シーン、プロファイル、プラグイン
+Scheduled tasks: {0} in place.	スケジュール タスク：{0} 件を配置済み。
+Search	検索
+Search Microsoft's catalog	Microsoftカタログで検索
+Search again	もう一度検索
+Search for drivers	ドライバーを検索
+Search shows only what is on this PC	検索には PC 内のものだけが表示されます
+See exactly what will be sent	送る内容をそのまま見る
+Send to {0}	{0} に送る
+Sends Microsoft only the minimum Windows requires	Windows が必要とする最小限だけを Microsoft に送ります
+Sent to the Recycle Bin: {0}. That space only comes back when it is emptied.	ごみ箱に入れました: {0}。空にするまで容量は戻りません。
+Sessions, history, skills and generated images	セッション、履歴、スキル、生成した画像
+Settings	設定
+Settings and lists	設定とリスト
+Settings and themes	設定とテーマ
+Settings of other programs	その他のプログラムの設定
+Settings, shortcuts, snippets and local history	設定、ショートカット、スニペット、ローカル履歴
+Show	表示
+Show file extensions	ファイルの拡張子を表示
+Shutting down really shuts down, so drivers start clean. Turning on takes a few seconds more	シャットダウンで完全に電源が切れ、ドライバーが新しい状態で始まります。起動は数秒長くなります
+Sign in to each profile's account to get the passwords back: {0}.	パスワードを戻すには、各プロファイルのアカウントにサインインしてください: {0}。
+Sign in to your accounts	アカウントにサインイン
+Sign out and back in to complete the look. Taskbar icons only open once the programs are installed.	外観を完全に反映するには、サインアウトして入り直してください。タスクバーのアイコンは、プログラムを入れると開けます。
+Skins, layouts and settings	スキン、レイアウト、設定
+Start of {0}	{0} の冒頭
+Steadier 1% lows, but less protection against malicious drivers. Some anti-cheats require it on. Needs a restart	1% lowは安定しますが、悪意あるドライバーへの保護が弱まります。有効化が必須のアンチチートもあります。要再起動
+Step by step	手順ガイド
+Stopping	停止中
+Stops Windows from storing captures of your screen	Windows が画面のキャプチャを保存するのを防ぎます
+Stops apps from using your profile for ads	アプリがあなたの情報を広告に使うのを防ぎます
+Suggest it again	また提案する
+Suggestions and self-installed apps	おすすめと勝手に入るアプリ
+Takes a minute or two on full disks.	いっぱいのディスクでは 1、2 分かかります。
+Takes effect on the next scan.	次のスキャンから有効です。
+Temporary files	一時ファイル
+Temporary files with a git repository	git リポジトリを含む一時ファイル
+Terminal and app sessions and settings	ターミナルとアプリのセッションと設定
+Terminal keys and logins	ターミナルの鍵とログイン
+Terminal, SSH and cloud logins	ターミナル、SSH、クラウドのログイン
+Terraform plugins (terraform init brings them back)	Terraform のプラグイン (terraform init で戻ります)
+That file usually holds a password or key, so I will not send it.	このファイルにはパスワードや鍵が入っていることが多いため、送りません。
+The AI did not answer within 3 minutes.	AI が 3 分以内に応答しませんでした。
+The AI said: {0}	AI の回答：{0}
+The Git project {0} has no copy on the internet. If it is not saved, it is lost.	Git プロジェクト {0} はインターネットにコピーがありません。保存しないと失われます。
+The WSL disk is still on this PC. Install WSL and run:	WSL のディスクはこの PC に残っています。WSL を入れて次を実行してください:
+The address is not the maker's, so nothing was downloaded.	アドレスがメーカーのものではないため、何もダウンロードしていません。
+The backup belongs to the user {0}, and this one is called {1}. AI conversations are tied to the folder path: for them to show up, use a user with the same name.	バックアップのユーザーは {0}、このユーザーは {1} です。AI の会話はフォルダーのパスに結び付いているため、表示するには同じ名前のユーザーを使ってください。
+The backup did not finish	バックアップが終わりませんでした
+The connected monitors are not the same as in the backup, so I left their position alone.	接続中のモニターがバックアップ時と違うため、配置は変えていません。
+The download did not finish. Check the internet and try again.	ダウンロードが完了しませんでした。接続を確認して、もう一度お試しください。
+The entire Linux system	Linux 全体
+The executables you downloaded and kept in a folder	ダウンロードしてフォルダーに置いている実行ファイル
+The file does not have the maker's signature, so I deleted it.	メーカーの署名がないため、ファイルを削除しました。
+The file does not have the maker's signature, so I did not open it.	メーカーの署名がないため、ファイルを開きませんでした。
+The full list appears in Restore.	全リストは「復元」で確認できます。
+The graphics card and the SSD do not have to wake up in the middle of the action	グラフィックカードとSSDがプレイ中に復帰待ちになりません
+The hosts file had {0} addresses that are missing here. Add them only if you recognize them:	hosts ファイルにあった {0} 件のアドレスがここにはありません。見覚えがあるものだけ追加してください:
+The install folder has projects of yours inside, and the uninstaller may take everything with it	インストール先にあなたのプロジェクトがあり、アンインストーラーがまとめて消すおそれがあります
+The look came back as files, but it was not applied: {0}	外観はファイルとして戻りましたが、適用できませんでした：{0}
+The maker's page has what was made for this exact model	メーカーのページに、この機種専用のものがあります
+The pointer always moves in proportion to your hand. Takes effect at the next sign-in	ポインターが常に手の動きと同じ比率で動きます。次のサインインから有効です
+The program rebuilds it on its own when needed	必要になればプログラムが自分で作り直します
+The rest of the folder	フォルダーの残り
+The two passwords do not match yet.	2 つのパスワードがまだ一致していません。
+The whole folder	フォルダー全体
+The {0} one. Choose the highest rate in Advanced display.	{0}のモニターです。ディスプレイの詳細設定で最高のレートを選んでください。
+The {0}x{1} monitor at {2} Hz did not accept the saved configuration. Is the video driver installed?	{0}x{1}、{2} Hz のモニターが保存した設定を受け付けませんでした。ビデオ ドライバーは入っていますか？
+These did not answer: {0}. Check the internet and search again.	応答なし：{0}。接続を確認して、もう一度検索してください。
+These do not start with Windows yet, because the program is not installed: {0}.	プログラムが入っていないため、まだ Windows と一緒に起動しません：{0}。
+These tasks need an administrator or another program. Import them in Task Scheduler: {0}.	これらのタスクには管理者権限か別のプログラムが必要です。タスク スケジューラでインポートしてください：{0}。
+This PC has no Windows license stored on the motherboard. Check that you have a key or a digital license before formatting.	この PC のマザーボードには Windows ライセンスがありません。初期化の前に、キーかデジタル ライセンスがあるか確認してください。
+This Windows does not have winget yet. Open the Microsoft Store, update App Installer and try again.	この Windows にはまだ winget がありません。Microsoft Store を開き、アプリ インストーラーを更新してからやり直してください。
+This Windows is older than the backup. The step by step is for after you reinstall.	この Windows はバックアップより古いものです。手順ガイドは再インストール後に使います。
+This item cannot be deleted from here.	この項目はここから削除できません。
+This place is on the Windows disk and disappears when you format. Use it only for testing.	この場所は Windows のディスク上にあり、初期化で消えます。テスト専用です。
+This program can open files on the PC by itself, and it cannot be blocked from here. If that bothers you, use Claude Code or Codex.	このプログラムは PC のファイルを自分で開くことができ、ここからは止められません。気になる場合は Claude Code か Codex を使ってください。
+Tick everything safe	安全なものをすべて選択
+Tick the ones that should stop starting by themselves. They stay installed, and unticking brings them back.	自動起動をやめるものにチェックします。アンインストールはされず、外せば元に戻ります。
+Tick to remove. They all come back through the Microsoft Store, but data stored in them is lost.	削除するものを選んでください。Microsoft Store から入れ直せますが、中のデータは失われます。
+Tick what it suggested	提案どおりに選ぶ
+Tips on the lock screen	ロック画面のヒント
+To bring the look back, the taskbar disappears for a few seconds.	外観を戻すとき、タスクバーが数秒間消えます。
+To reinstall everything at once later	後でまとめて入れ直すため
+To send straight to the cloud, set up rclone. Or choose your Google Drive folder.	クラウドへ直接送るには rclone を設定するか、Google Drive のフォルダーを選んでください。
+Too big for the Recycle Bin: {0}	ごみ箱に入りきりません: {0}
+Tune Windows	Windowsを調整
+Turn off Fast startup	高速スタートアップをオフ
+Turn off Memory integrity	メモリ整合性をオフ
+Turn off background game recording	バックグラウンドのゲーム録画をオフ
+Turn off mouse acceleration	マウスの加速をオフ
+Turn off the Sticky Keys shortcut	固定キーのショートカットをオフ
+Turn on Game Mode	ゲームモードをオン
+Turn on XMP or EXPO in the BIOS. It weighs heavily on 1% lows.	BIOSでXMPかEXPOをオンにします。1% lowに大きく効きます。
+Turn on hardware GPU scheduling	ハードウェアGPUスケジューリングをオン
+Turning off services, network tweaks, timers and process priority: they promise a lot, usually deliver little and can break things. The native NVMe driver from Windows Server also stays out: there are reports of safe mode failing to start.	サービスの停止、ネットワークの小技、タイマー、プロセス優先度は、期待ほどの効果は出にくく、不具合の原因にもなります。Windows ServerのネイティブNVMeドライバーも、セーフモードが起動しない報告があるため対象外です。
+Turns off Game Bar capture. Keep it if you record with it	Game Bar の録画を止めます。録画に使う人は残してください
+Turns the feature on, required by DLSS frame generation. Needs a restart	DLSS のフレーム生成に必要な機能をオンにします。再起動が必要です
+Two equal sticks double the bandwidth, and games feel it.	同じメモリを2枚挿すと帯域が倍になり、ゲームに効きます。
+USB ports always awake	USBポートを常に有効
+Undo the look	外観を元に戻す
+Undoing the look	外観を元に戻しています
+Unity Library (Unity rebuilds it when opened)	Unity の Library (開くと Unity が作り直します)
+Unity temporary files	Unity の一時ファイル
+Unreal intermediates	Unreal の中間ファイル
+Untick all	選択を解除
+Uploading updates to other PCs	他の PC への更新プログラムの送信
+Use at least {0} characters.	{0} 文字以上にしてください。
+Use it here anyway	それでもここで使う
+Variables and PATH: {0} updated.	変数と PATH：{0} 件を更新。
+Videos	ビデオ
+Virtual machine or WSL disk. If you no longer use it, remove it through WSL, Hyper-V or VMware	仮想マシンか WSL のディスクです。不要なら WSL、Hyper-V、VMware から削除してください
+WSL stays on the other disk, but the new Windows does not know it. Reconnect with `wsl --import-in-place`: {0}.	WSL は別のディスクに残りますが、新しい Windows は認識しません。`wsl --import-in-place` でつなぎ直してください：{0}。
+Wallpaper, icon positions, taskbar, Start, colors, cursor and monitors	壁紙、アイコンの位置、タスクバー、スタート、色、カーソル、モニター
+Wallpaper, icons, taskbar and monitors. The taskbar disappears for a few seconds, and you can undo it.	壁紙、アイコン、タスク バー、モニター。タスク バーが数秒消えますが、元に戻せます。
+Web build cache	Web ビルドのキャッシュ
+What came back is not repeated: fix what is listed below and continue the step.	戻ったものは繰り返しません。下の問題を解決して、この手順を続けてください。
+What can't be left behind?	置いていけないものは？
+What is taking up space?	何が容量を使っている?
+What it will see	AI に見えるもの
+What no backup brings back on its own.	どのバックアップでも自動では戻らないもの。
+What was left out on purpose	あえて入れていないもの
+What weighs the most, and only you can change	最も効くのに、あなたにしか変えられないもの
+Whatever already exists there is renamed, never deleted. Close the programs first.	その場所に既にあるものは名前を変えて残し、削除しません。先にプログラムを閉じてください。
+Where is the backup?	バックアップはどこですか？
+Widgets and news	ウィジェットとニュース
+Window managers and bars	ウィンドウ管理ツールとバー
+Window zones, shortcuts and settings	ウィンドウの領域、ショートカット、設定
+Windows Update did not install everything (code {0}). Try again in Windows Settings.	Windows Updateですべてをインストールできませんでした（コード{0}）。Windowsの設定でもう一度お試しください。
+Windows Update downloads	Windows Update のダウンロード
+Windows Update is downloading and installing. It may take a few minutes.	Windows Updateがダウンロードとインストールをしています。数分かかることがあります。
+Windows asks for permission once and creates a restore point first, if that is turned on.	Windowsが一度だけ許可を求め、有効なら先に復元ポイントを作成します。
+Windows could not open it, or you cancelled	Windows が開けなかったか、キャンセルされました
+Windows did not grant administrator permission, so nothing changed.	Windows が管理者権限を許可しなかったため、何も変わっていません。
+Windows itself is the one that cleans this safely	ここを安全に片付けられるのは Windows 自身です
+Windows look	Windows の外観
+Windows returned the error {0}	Windows がエラー {0} を返しました
+Windows settings	Windows の設定
+Windows temporary files	Windows の一時ファイル
+Without a driver	ドライバーなし
+Worktree in use	使用中の worktree
+Worktree locked on purpose (git worktree lock)	意図的にロックされた worktree (git worktree lock)
+Worktree with a broken .git file, so git cannot check it	.git ファイルが壊れた worktree なので、git で確認できません
+You can test it in a separate folder before formatting, without touching anything on the PC.	初期化の前に、PC に触れず別のフォルダーで試せます。
+You chose to keep it on {0}	{0} に残すと決めました
+You passed on it {0} times, so I stopped suggesting it on {1}	{0} 回見送られたので、{1} から提案をやめました
+Your PC at full speed	PCを全速力に
+Your Ryzen X3D has two groups of cores, and AMD recommends Balanced so games stay on the one with more cache.	お使いのRyzen X3Dにはコア群が2つあり、AMDはゲームがキャッシュの多い側で動くよう「バランス」を推奨しています。
+Your folders on the Windows disk	Windows のディスクにあるあなたのフォルダー
+Your upload stops serving updates to the internet	あなたの回線で更新プログラムを配らなくなります
+a backup with this name already exists, try again in a second	同じ名前のバックアップがあります。1 秒後にもう一度お試しください
+already like this	設定済み
+and {0} more	ほか {0} 件
+cancelled	キャンセルされました
+changed or failed while copying	コピー中に変更されたか失敗しました
+changed since the scan, so I can no longer be sure it can be generated again	スキャン後に変わったため、再生成できるとは言えなくなりました
+changed since the scan: {0}	スキャン後に変わりました: {0}
+commits outside any branch: {0}	どのブランチにもないコミット: {0}
+copied while the program was open, may be incomplete	プログラムが開いたままコピーしたため、不完全な可能性があります
+could not check the path: {0}	パスを確認できませんでした: {0}
+could not copy all the taskbar icons	タスクバーのアイコンをすべてはコピーできませんでした
+could not copy the Start menu	スタート メニューをコピーできませんでした
+could not copy the wallpaper	壁紙をコピーできませんでした
+could not generate: {0}	作成できませんでした：{0}
+could not open	開けず
+could not open {0}: {1}	{0} を開けませんでした：{1}
+could not reconnect folder {0} to {1}	フォルダー {0} を {1} につなぎ直せませんでした
+could not save what you chose to keep: {0}	残すと決めた内容を保存できませんでした: {0}
+dangerous path inside the backup	バックアップ内に危険なパスがあります
+deleted only part of it. The rest is in {0} ({1})	一部だけ削除しました。残りは {0} にあります ({1})
+does not fit in the Recycle Bin. Tick the option to delete for good to remove it	ごみ箱に入りません。削除するには完全削除を選んでください
+done	完了
+exists only in the cloud	クラウドにしかありません
+failed without saying why	理由不明で失敗しました
+files that git ignores and that won't come back: {0}	git が無視していて元に戻らないファイル: {0}
+has an Unwipe backup inside	中に Unwipe のバックアップがあります
+in use by a program, or no permission. Nothing was deleted	プログラムが使用中か、権限がありません。何も削除していません
+is a protected folder (credentials, AIs or Windows)	保護されたフォルダーです (認証情報、AI、Windows)
+is a shortcut to another folder, I did not follow it	別のフォルダーへのリンクなので、たどりませんでした
+is a shortcut to another place	別の場所へのリンクです
+is a system or personal folder, or has one inside	システムか個人のフォルダー、またはそれを含むフォルダーです
+is a whole disk or a network folder	ディスク全体かネットワーク フォルダーです
+is the folder this app is running from	このアプリが動いているフォルダーです
+list	リスト
+maker not on my list	リストにないメーカー
+needs administrator	管理者権限が必要
+no longer exists	もうありません
+no remote, exists only on this PC	リモートなし、この PC にしかありません
+open in another program	別のプログラムで開かれています
+other caches	その他のキャッシュ
+part {0} is damaged or incomplete	パート {0} が破損しているか不完全です
+stashes: {0}	保存された stash: {0}
+the Recycle Bin did not take {0}	ごみ箱に {0} が入りませんでした
+the Recycle Bin refused: {0}	ごみ箱が拒否しました: {0}
+the folder is gone, but the record stayed. Run `git worktree prune` in the main repository	フォルダーは消えましたが登録が残りました。本体リポジトリで `git worktree prune` を実行してください
+the key file is damaged	鍵ファイルが破損しています
+the look file is damaged	外観ファイルが破損しています
+the manifest is damaged	マニフェストが破損しています
+the manifest points outside the backup	マニフェストがバックアップの外を指しています
+the password is too short	パスワードが短すぎます
+the program list is not in this backup	このバックアップにプログラムの一覧がありません
+the settings file is damaged	設定ファイルが破損しています
+this backup was made by a newer version of the app	このバックアップは新しいバージョンのアプリで作られています
+this item is protected	この項目は保護されています
+today	今日
+uncommitted files: {0}	コミットしていないファイル: {0}
+unexpected error, stopped at this item	予期しないエラーのため、この項目で止めました
+unexpected file type in the backup	バックアップ内に想定外の種類のファイルがあります
+unknown	時期不明
+unknown item inside the backup	バックアップ内に不明な項目があります
+unmerged branch, but already pushed to the remote	未マージのブランチですが、リモートに送信済みです
+unmerged branch, unpushed commits: {0}	未マージのブランチ、プッシュしていないコミット: {0}
+unpushed commits: {0}	プッシュしていないコミット: {0}
+up to date	最新です
+wrong password	パスワードが違います
+yesterday	昨日
+{0} Git projects here have no copy on the internet, such as {1}. If they are not saved, they are lost.	ここの Git プロジェクト {0} 件は、{1} などインターネットにコピーがありません。保存しないと失われます。
+{0} already existed and became {1}	{0} は既にあったため {1} に変わりました
+{0} already exists	{0} はすでにあります
+{0} browsers	{0} のブラウザー
+{0} cache	{0} のキャッシュ
+{0} changes to apply	適用する変更 {0} 件
+{0} days ago	{0} 日前
+{0} did not return an answer I understand. Open it once and check that you are signed in.	{0} から理解できる回答がありませんでした。一度開いて、ログインが有効か確認してください。
+{0} does not match what was saved	{0} が保存した内容と一致しません
+{0} files were left out	{0} 個のファイルが含まれていません
+{0} files, {1}. I only read names, sizes and dates.	{0} 個のファイル、{1}。名前、サイズ、日付だけを読みます。
+{0} free	空き {0}
+{0} free of {1}	{1} 中 {0} 空き
+{0} is in use. Close the program and try again ({1})	{0} は使用中です。プログラムを閉じてもう一度お試しください（{1}）
+{0} is looking at the list	{0} がリストを見ています
+{0} items	{0} 件
+{0} items in {1}	{1} の {0} 件
+{0} items ticked	{0} 件を選択中
+{0} items ticked, out of {1} found	{0} 項目を選択、見つかったのは {1}
+{0} items, {1}	{0} 件、{1}
+{0} items. Emptying it removes the chance to undo	{0} 件。空にすると元に戻せません
+{0} items. Nothing was thrown away in the last 30 days	{0} 件。この 30 日は何も捨てられていません
+{0} locks passwords and logins to this Windows, and they will not open on the new one. Sometimes extensions are turned off too. Sync the account or export the passwords before formatting.	{0} はパスワードとログインをこの Windows に結び付けるため、新しい Windows では開けません。拡張機能が無効になることもあります。初期化の前に同期するか、パスワードを書き出してください。
+{0} look settings were not applied.	外観の設定 {0} 件を適用できませんでした。
+{0} missing. Install the ones you still use from here:	{0} 件足りません。まだ使うものをここから入れてください:
+{0} models	{0} のモデル
+{0} months ago	{0} か月前
+{0} of {1}	{0} / {1}
+{0} of {1} stayed, in use by a program	{1} 件中 {0} 件が残りました。プログラムが使用中です
+{0} of {1} ticked	{0} / {1} を選択
+{0} profiles: favorites, history and extensions	{0} 個のプロファイル：お気に入り、履歴、拡張機能
+{0} removed here so far, in {1} items.	ここでこれまでに {0}、{1} 件を削除しました。
+{0} system folders were left out for lack of permission. That is normal.	権限がないため {0} 個のシステム フォルダーを飛ばしました。正常な動作です。
+{0} warnings	注意 {0} 件
+{0} would take {1} of {2} items. The reason is shown in each one.	{0} なら {2} 項目中 {1} 項目を持っていきます。理由は各項目にあります。
+{0} years ago	{0} 年前
+{0}'s official tool finds out what is missing and installs it	{0}公式ツールが不足分を見つけてインストールします
+{0}, the latest one	{0}（最新版）
+{0}. Nothing was deleted	{0}。何も削除していません
+{0}. The project is idle	{0}。プロジェクトは休止中です
+{0}. The project is idle, but I can't be sure everything can be downloaded again	{0}。プロジェクトは休止中ですが、すべて再ダウンロードできる保証はありません
+{0}. The project is in use	{0}。プロジェクトは使用中です
+{0}. While open they lock files, and whatever cannot be read is left out.	{0}。開いているとファイルが使用中になり、読めないものは含まれません。
+{0}: I opened the removal screen. Finish there and scan again.	{0}: 削除画面を開きました。そこで完了してから再スキャンしてください。

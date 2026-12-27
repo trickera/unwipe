@@ -1,0 +1,574 @@
+1 warning	1 条注意事项
+A quieter Windows	更安静的 Windows
+AI: delete	AI：删除
+AI: keep	AI：保留
+AI: leave	AI：留下
+AI: take	AI：带走
+AMD chipset	AMD 芯片组
+About the ticked items or, if none, the largest ones in this list.	针对所选项目；没有选择时，针对此列表中最大的项目。
+Add folder	添加文件夹
+Add to hosts	添加到 hosts
+Added by you	由你添加
+Ads in File Explorer	资源管理器中的广告
+Advertising	广告
+Advertising ID	广告 ID
+Almost there	就快完成了
+Also show the contents of a file	同时提供某个文件的内容
+Also tick Windows look: it is what registers the fonts again.	请同时勾选“Windows 外观”，由它重新注册字体。
+Anyone with the backup and the password can enter your accounts. Use a strong password.	拿到备份和密码的人就能进入你的账户。请使用强密码。
+App sessions and settings	应用的会话和设置
+AppData folders the app does not know, up to 300 MB each	应用不认识的 AppData 文件夹，每个不超过 300 MB
+Applies to your account. Anything saved inside them is deleted too.	只影响你的账户。应用里保存的内容会一并删除。
+Apply	应用
+Apply Windows settings	应用 Windows 设置
+Apply the Windows settings	应用 Windows 设置
+Applying Windows settings	正在应用 Windows 设置
+Apps that came along	系统自带的应用
+Artificial intelligence	人工智能
+Ask an AI for its opinion	征求 AI 的意见
+Avoids mouse, keyboard and headset hiccups from ports going to sleep	避免端口休眠导致鼠标、键盘和耳机卡顿
+BIOS, sound, network and the rest	BIOS、声音、网络及其他
+Back	返回
+Backup made by Unwipe	由 Unwipe 创建的备份
+Backup password	备份密码
+Backup saved	备份已保存
+Backup with a problem	备份有问题
+Bar, islands and shell settings	任务栏、灵动岛和外壳设置
+Before saving	保存之前
+Bring back	恢复
+Bring the files back	恢复文件
+Bring your things back	把你的东西带回来
+Browsers	浏览器
+Builds and output	构建与输出
+Caches	缓存
+Can be downloaded again, but it is a large download. Delete it if you don't use it	可以重新下载，但体积很大。不用就删除
+Can be generated again	可以重新生成
+Cancel	取消
+Cancelled	已取消
+Cargo git checkouts	Cargo 的 git 检出
+Cargo packages	Cargo 包
+Changing Windows	正在更改 Windows
+Chats and settings, without the models	对话和设置，不含模型
+Chats are tied to the path of each project. On the new Windows, create the user with the same name ({0}) and keep the projects in the same folders.	对话与每个项目的路径绑定。在新的 Windows 中，请用相同的名称（{0}）创建用户，并把项目放在相同的文件夹里。
+Chats, memory and settings	对话、记忆和设置
+Chats, memory, skills and settings	对话、记忆、技能和设置
+Chats, memory, skills, plugins and settings of every account	所有账户的对话、记忆、技能、插件和设置
+Chats, rules and settings	对话、规则和设置
+Check again	重新检查
+Check what is missing	检查还缺什么
+Checking projects and worktrees in git	正在用 git 检查项目和 worktree
+Checking the warnings	正在检查注意事项
+Checking what is installed	正在检查已安装的程序
+Checking {0}	正在校验 {0}
+Choose folder	选择文件夹
+Choose items	选择项目
+Choose where to keep it	选择保存位置
+Cleanup	清理
+Cleanup done	清理完成
+Click a step to review it or run it again.	点击某个步骤可查看或重做。
+Clock and fan profiles	频率和风扇配置
+Close the program first, or part of the cache will stay.	请先关闭程序，否则部分缓存会留下。
+Close these before restoring: {0}.	恢复之前请先关闭：{0}。
+Close these programs	请关闭这些程序
+Closes a frozen program with a right-click	右键即可关闭卡住的程序
+Cloud {0}	云端 {0}
+Collapse	收起
+Conversations, browsers, program settings and folders go back to their places. Anything already there is renamed, never deleted.	对话、浏览器、程序设置和文件夹会回到原位。已存在的内容会重命名，绝不删除。
+Copilot CLI, Continue, Aider and shared skills	Copilot CLI、Continue、Aider 和共享技能
+Copy	复制
+Crash reports	崩溃报告
+Create the backup password	设置备份密码
+Created right at the root of the disk	直接建在磁盘根目录下
+Data from a program I don't recognize. Check whose it is first	我不认识的程序的数据。请先确认属于谁
+Days without changes before a project counts as idle	项目多少天没有改动算作闲置
+Delete	删除
+Delete these for good, with no way back	彻底删除这些，无法恢复
+Delete these items?	删除这些项目？
+Delete ticked	删除所选
+Deleted on {0} and already back, so the project is still in use	{0} 删除过，现在又出现了，说明项目仍在使用
+Deleting empties the Recycle Bin, with no way back.	删除时会清空回收站，无法恢复。
+Deleting opens the official removal screen.	删除时会打开官方卸载界面。
+Deleting removes it for good, without going through the Recycle Bin.	删除后会彻底消失，不经过回收站。
+Deleting removes the folder for good and git forgets the worktree. The branch stays.	删除后文件夹会彻底消失，git 会忘记该 worktree。分支会保留。
+Deleting sends it to the Recycle Bin. The space only comes back when the bin is emptied.	删除后会进入回收站。清空回收站后空间才会释放。
+Deleting {0}	正在删除 {0}
+Desktop	桌面
+Desktop, taskbar, monitors and colors just as they are	桌面、任务栏、显示器和颜色，保持现在的样子
+Device Windows does not recognize	Windows 无法识别的设备
+DirectX 10 and 11 games in borderless get the latency of full screen	无边框窗口的 DirectX 10 和 11 游戏获得全屏级延迟
+Dismiss	忽略
+Do it again	重做
+Documents	文档
+Don't touch	不要动
+Done	完成
+Done. Go back to Unwipe to check what is missing.	完成。请回到 Unwipe 检查还缺什么。
+Done. Some settings only show after a restart.	完成。部分设置要重启后才会生效。
+Download	下载
+Downloaded, and the signature is the maker's. The installer opens and you choose the options.	已下载，签名来自制造商。安装程序打开后由你选择选项。
+Downloads	下载
+Drivers	驱动程序
+Drivers from the source	来自官方源头的驱动
+During setup, delete only the Windows partition ({0}). The other disks appear in the same list.	安装时只删除 Windows 分区（{0}）。其他磁盘会出现在同一个列表里。
+Each block is worth {0}. Lit goes into the backup, dim stays behind.	每个方块代表 {0}。亮的会进入备份，暗的会留下。
+Each part was checked on upload. Before formatting, test the return in Restore.	每个分卷上传时都已校验。格式化之前，请在“恢复”中试一次。
+Edge no longer starts with Windows or keeps running after you close it	Edge 不再随 Windows 启动，关闭后也不再驻留
+Edge running hidden	Edge 在后台隐藏运行
+Editor preferences	编辑器偏好设置
+End task from the taskbar	从任务栏结束任务
+Entire profiles: favorites, history and extensions	完整的配置文件：收藏夹、历史记录和扩展
+Every part matches what was saved.	所有分卷都与保存时一致。
+Everything	全部
+Everything here is already on the main branch.	这里的内容都已在主分支中。
+Everything is back	全部恢复完成
+Everything is encrypted. Keep the password away from this PC: without it nobody opens the backup, not even you.	所有内容都会加密。请把密码放在这台电脑以外的地方：没有它，谁也打不开备份，包括你自己。
+Extra free space: {0}	新增可用空间：{0}
+Favorites, history and extensions	收藏夹、历史记录和扩展
+Favorites, history, extensions and saved passwords	收藏夹、历史记录、扩展和已保存的密码
+File Explorer and taskbar	资源管理器和任务栏
+Folder, hard drive or USB stick	文件夹、硬盘或 U 盘
+Fonts you installed	你安装的字体
+For those who play competitively and want everything the PC can give. Everything here can be undone.	为竞技玩家和想榨干电脑性能的人准备。这里的一切都可以撤销。
+Free up space	释放空间
+From Windows Update	来自 Windows 更新
+From Windows and your programs	来自 Windows 和你的程序
+From the maker	来自制造商
+Full context menu	完整的右键菜单
+Game saves	游戏存档
+Games	游戏
+Games: less input lag, steadier 1% lows	游戏：更低输入延迟，更稳定的 1% low
+Git did not respond. Check first	git 没有响应。请先确认
+Go to the Recycle Bin: {0} ({1})	移入回收站：{0}（{1}）
+Godot cache	Godot 缓存
+Gone for good, no way back: {0} ({1})	彻底删除，无法恢复：{0}（{1}）
+Gradle cache	Gradle 缓存
+Has a program inside, with no registered uninstaller	里面有程序，但没有注册卸载程序
+Has other projects inside ({0}). Look at them one by one	里面有其他项目（{0}）。请逐个查看
+Helps you spot an .exe disguised as a document	便于识破伪装成文档的 .exe
+High performance	高性能
+High performance keeps the CPU from slowing down between frames. On a laptop, use it plugged in.	高性能可避免 CPU 在帧与帧之间降速。笔记本请接通电源使用。
+Holds back updates and background work while you play	游戏时抑制更新和后台任务
+I could not change the wallpaper. The image is in the restored folder.	无法更换壁纸。图片在恢复的文件夹里。
+I could not remove: {0}.	无法移除：{0}。
+I did not find Claude Code, Codex, Antigravity or OpenCode on this PC. Install one, sign in and try again.	这台电脑上没有找到 Claude Code、Codex、Antigravity 或 OpenCode。请安装其中一个，登录后再试。
+I did not find a complete backup here. Choose the folder that contains Unwipe and the date.	这里没有完整的备份。请选择名称包含 Unwipe 和日期的文件夹。
+I did not find rclone on this PC	这台电脑上没有找到 rclone
+I did not find that AI on this PC.	这台电脑上没有找到该 AI。
+I do not know where this goes on this PC	不知道该把它恢复到这台电脑的哪里
+I look at the whole disks and tell you what can go and why: caches, builds, idle projects, programs and large files. Nothing goes without your confirmation.	我会查看整个磁盘，告诉你什么可以删除以及原因：缓存、构建、闲置项目、程序和大文件。未经你确认，不会删除任何内容。
+I look only in Windows Update and on the makers' sites. They receive the models of your parts, and nothing is installed without your click.	我只在 Windows 更新和制造商网站查找。它们会收到你的硬件型号，未经你点击不会安装任何东西。
+I reopened the whole backup with your password, and everything matches.	已用你的密码重新打开整个备份，内容全部一致。
+Idle download	闲置的下载
+Idle in the temp folder, but with a repository inside. Check that it isn't your work	在临时文件夹里闲置，但里面有仓库。请确认不是你的工作
+Idle project without git. This may be the only copy	闲置项目，没有 git。这可能是唯一的副本
+Idle project, but it has {0}	闲置项目，但有 {0}
+Idle project. The commits are on the remote and it can be cloned again	闲置项目。提交都在远程，可以重新克隆
+Idle worktree, already merged and with nothing pending	闲置的 worktree，已合并，没有待处理内容
+Idle worktree, but it has {0}	闲置的 worktree，但有 {0}
+If the card and the motherboard support it, turn on Above 4G Decoding and Resizable BAR in the BIOS.	如果显卡和主板支持，请在 BIOS 中开启 Above 4G Decoding 和 Resizable BAR。
+Ignored by git. Usually a build or render, check first	被 git 忽略。通常是构建或渲染结果，请先确认
+Ignored by git: {0}	被 git 忽略：{0}
+In a separate folder, for testing	恢复到单独的文件夹，用于测试
+In the background	后台
+In the original place	恢复到原位置
+Install	安装
+Install Windhawk first. Some settings live in the system registry and are not saved.	请先安装 Windhawk。部分设置存在系统注册表中，不会被保存。
+Install my programs	安装我的程序
+Install the programs	安装程序
+Install {0}	安装 {0} 项
+Installed mods and settings	已安装的模组和设置
+Installed programs	已安装的程序
+Installed.	已安装。
+Installed. Restart to finish.	已安装。请重启以完成。
+Installing in the terminal. Let it finish.	正在终端中安装。请等它完成。
+Intel parts	Intel 硬件
+Internet in Start search	开始菜单搜索中的网络结果
+It is in the kept folder {0}	位于保留的文件夹 {0} 中
+It is in the temp folder and idle, but the name looks chosen by a person. Check first	在临时文件夹里闲置，但名称像是有人取的。请先确认
+It only recommends: you do the picking. The question goes straight from this PC to your account at the chosen AI company.	它只提建议，由你来勾选。问题会从这台电脑直接发送到你在所选 AI 公司的账户。
+Keep an eye on	请留意
+Keep and stop suggesting	保留并不再建议
+Keep everything in {0}	保留 {0} 中的全部内容
+Keep the backup until you have used the new Windows for a few days.	请保留备份，直到新 Windows 用过几天。
+Keeps the picture and removes the promotional text	保留图片，去掉推广文字
+Kept	已保留
+Keys and access	密钥和访问凭据
+Large file	大文件
+Large files	大文件
+Large folder that is neither a project nor a known cache	大文件夹，既不是项目也不是已知缓存
+Large folders	大文件夹
+Last used	上次使用
+Leaves through the official uninstaller	通过官方卸载程序移除
+Left out, because it is recreated or downloaded again: {0}	不包含以下内容，因为会重新生成或下载：{0}
+List of vaults and settings. The notes stay in your folders	库列表和设置。笔记仍在你的文件夹里
+Look	外观
+Looking at caches, programs and games	正在查看缓存、程序和游戏
+Looking for large files and folders	正在查找大文件和大文件夹
+Looking for programs and folders	正在查找程序和文件夹
+Loose folders in {0}	{0} 中的零散文件夹
+Low latency in windowed games	窗口化游戏低延迟
+Main repository of other worktrees ({0}). Deleting it breaks them all	其他 worktree 的主仓库（{0}）。删除会让它们全部失效
+Main repository: {0}	主仓库：{0}
+Mark as done	标记为完成
+Measuring project builds	正在测量项目构建
+Measuring your personal files	正在统计你的个人文件
+Memory at {0} MT/s, but it reaches {1} MT/s	内存运行在 {0} MT/s，但可达 {1} MT/s
+Memory database and pages	记忆数据库和页面
+Memory, chats and settings	记忆、对话和设置
+Monitor at {0} Hz, but it reaches {1} Hz	显示器运行在 {0} Hz，但可达 {1} Hz
+Music	音乐
+Name and version of each one, with VS Code extensions and npm packages	每个程序的名称和版本，以及 VS Code 扩展和 npm 包
+Name, folder, size and number of files of each item. Passwords, keys and the Keys and access category never go.	每个项目的名称、文件夹、大小和文件数量。密码、密钥以及“密钥和访问凭据”类别绝不会发送。
+Name, folder, size, date and the app's reason for {0} items. No file contents.	{0} 个项目的名称、文件夹、大小、日期和应用给出的理由。不含文件内容。
+No account connected, so nothing syncs: {0}.	没有连接账户，因此不会同步：{0}。
+No record of when it was last opened. Leaves through the official uninstaller	没有上次打开的记录。通过官方卸载程序移除
+Node packages (npm install brings them back)	Node 包（npm install 可恢复）
+None from the list is installed.	列表中的应用都没有安装。
+None starts by itself.	没有自动启动的程序。
+Not everything was restored	没有全部恢复
+Nothing half-done was used.	没有使用任何未完成的内容。
+Nothing has changed yet. Tick what you want and apply.	目前没有任何更改。勾选需要的项目，然后应用。
+Nothing has touched them for more than {0} days	超过 {0} 天没有人动过
+Nothing here.	这里没有内容。
+Nothing newer for what is connected to this PC.	连接到此电脑的设备没有更新的驱动。
+Nothing was deleted	没有删除任何内容
+Old temporary files	旧的临时文件
+On the way back, you choose whether to apply it. It may contain API keys kept in variables.	恢复时由你决定是否应用。可能包含存在变量里的 API 密钥。
+Only one memory stick	只有一条内存
+Only the ones for your account	仅限你的账户
+Only what is safe and reversible: untick and apply to undo. Defender, Windows Update and the Store stay intact.	只包含安全且可撤销的项目：取消勾选并应用即可撤销。Defender、Windows 更新和应用商店保持不变。
+Only {0} free on this disk.	此磁盘仅剩 {0} 可用。
+Only {0} free. It may fit once compressed, but it is risky.	只剩 {0} 可用。压缩后也许放得下，但有风险。
+Open	打开
+Open backup	打开备份
+Open each AI and check that the conversations show up. If it asks, sign in again.	打开每个 AI，确认对话都在。如有提示，请重新登录。
+Open folder	打开文件夹
+Open in Explorer	在资源管理器中打开
+Open session and settings	已登录的会话和设置
+Open support	打开支持页面
+Open the official removal screen: {0} ({1})	打开官方卸载界面：{0}（{1}）
+Open the site	打开网站
+OpenAI app data	OpenAI 应用的数据
+Opens a terminal and winget downloads each one from its official source.	打开终端，由 winget 从官方来源逐个下载。
+Opens a terminal, and winget downloads each one from the official source, along with extensions and npm packages. Accept the Windows prompts and come back here.	会打开终端，由 winget 从官方来源下载每个程序，并安装扩展和 npm 包。请同意 Windows 的提示，然后回到这里。
+Optional diagnostic data	可选诊断数据
+Optional. Uses the one you already have installed, and you see first what will be sent.	可选。使用你已安装的 AI，发送之前你能看到全部内容。
+Orphan worktree: the main repository no longer knows it, so git cannot check it	孤立的 worktree：主仓库已不认识它，git 无法检查
+Other agents	其他智能体
+PATH, variables, scheduled tasks and startup programs	PATH、变量、计划任务和开机启动程序
+PATH, variables, tasks and startup. Only adds what is missing.	PATH、变量、任务和开机启动。只补上缺少的部分。
+PCI Express at full power	PCI Express 全功率
+Password	密码
+Password ready.	密码可用。
+Per-account settings and screenshots	各账户的设置和截图
+Performance	性能
+Personal files	个人文件
+Pictures	图片
+Portable programs that start with Windows	随 Windows 启动的便携程序
+Power	电源
+Preferences, shortcuts and add-ons	偏好设置、快捷键和插件
+Pressing Shift five times no longer pulls you out of the game. Takes effect at the next sign-in	连按五次 Shift 不再把你踢出游戏。下次登录生效
+Previous version of Windows	以前的 Windows 版本
+Privacy	隐私
+Profiles, settings and aliases	配置文件、设置和别名
+Program list	程序列表
+Programs	程序
+Programs that start with Windows	随 Windows 启动的程序
+Project in use	项目正在使用
+Projects	项目
+Python cache	Python 缓存
+Python environment	Python 环境
+Reading the disks	正在读取磁盘
+Reading the hardware and asking the official sources. It takes about 20 seconds.	正在读取硬件并查询官方来源，约需 20 秒。
+Reapplying the look	正在恢复外观
+Recall	Recall
+Records of programs that crashed. Only useful to investigate the error	程序崩溃的记录。只用于排查错误
+Recycle Bin	回收站
+Recycle Bin ({0})	回收站（{0}）
+Recycle Bin emptied, no way back: {0} ({1})	清空回收站，无法恢复：{0}（{1}）
+Remove	去掉
+Remove and apply	移除并应用
+Remove these apps?	移除这些应用？
+Removes OneDrive and Microsoft 365 notices from folders	去掉文件夹里的 OneDrive 和 Microsoft 365 通知
+Removes the news panel from the taskbar	去掉任务栏上的新闻面板
+Removes tips, Start ads and apps Windows downloads without asking	去掉提示、开始菜单广告和 Windows 擅自下载的应用
+Repeat the password	再次输入密码
+Resizable BAR is off	Resizable BAR 已关闭
+Restore	恢复
+Restore the look	恢复外观
+Restore this last, with the programs already installed. Explorer restarts, and you can undo it. Icon and taskbar positions may change if the Windows version is different.	请在程序都装好之后最后恢复。资源管理器会重启，并且可以撤销。如果 Windows 版本不同，图标和任务栏的位置可能会变。
+Restored	已恢复
+Restoring {0}	正在恢复 {0}
+Review	待确认
+Review and save	检查并保存
+Right-click opens straight to every option	右键直接显示全部选项
+Run `wsl --shutdown` before saving. On the way back, reconnect with `wsl --import-in-place`.	保存之前请运行 `wsl --shutdown`。恢复时用 `wsl --import-in-place` 重新连接。
+Rust build	Rust 编译产物
+Safe to delete	可以删除
+Save	保存
+Save backup	保存备份
+Saved on {0} (UTC), by user {1}	保存于 {0}（UTC），用户 {1}
+Saved, but the check failed: {0}. Do not format relying on this backup.	已保存，但校验失败：{0}。请不要依赖这个备份去格式化。
+Saves and settings, without the games	存档和设置，不含游戏本体
+Saves only the list, not the installers. winget installs the noted version, or the current one if it is no longer available.	只保存列表，不保存安装程序。winget 会安装记录的版本，如果已下架则安装当前版本。
+Saving {0}	正在保存 {0}
+Scan again	重新分析
+Scan the disks	扫描磁盘
+Scenes, profiles and plugins	场景、配置和插件
+Scheduled tasks: {0} in place.	计划任务：{0} 个已就位。
+Search	搜索
+Search Microsoft's catalog	搜索微软目录
+Search again	重新搜索
+Search for drivers	查找驱动
+Search shows only what is on this PC	搜索只显示电脑里的内容
+See exactly what will be sent	查看将要发送的全部内容
+Send to {0}	发送给 {0}
+Sends Microsoft only the minimum Windows requires	只向微软发送 Windows 要求的最少数据
+Sent to the Recycle Bin: {0}. That space only comes back when it is emptied.	已移入回收站：{0}。清空回收站后这些空间才会释放。
+Sessions, history, skills and generated images	会话、历史、技能和生成的图片
+Settings	设置
+Settings and lists	设置和列表
+Settings and themes	设置和主题
+Settings of other programs	其他程序的设置
+Settings, shortcuts, snippets and local history	设置、快捷键、代码片段和本地历史
+Show	展开
+Show file extensions	显示文件扩展名
+Shutting down really shuts down, so drivers start clean. Turning on takes a few seconds more	关机即真正关机，驱动干净启动。开机会多几秒
+Sign in to each profile's account to get the passwords back: {0}.	登录每个配置文件的账户以找回密码：{0}。
+Sign in to your accounts	登录账户
+Sign out and back in to complete the look. Taskbar icons only open once the programs are installed.	请注销后重新登录，让外观完全生效。装好对应程序后，任务栏图标才能打开。
+Skins, layouts and settings	皮肤、布局和设置
+Start of {0}	{0} 的开头部分
+Steadier 1% lows, but less protection against malicious drivers. Some anti-cheats require it on. Needs a restart	1% low 更稳定，但对恶意驱动的防护减弱。部分反作弊要求开启。需要重启
+Step by step	分步指南
+Stopping	正在停止
+Stops Windows from storing captures of your screen	阻止 Windows 保存你的屏幕截图
+Stops apps from using your profile for ads	阻止应用利用你的资料投放广告
+Suggest it again	重新建议
+Suggestions and self-installed apps	推荐内容和自动安装的应用
+Takes a minute or two on full disks.	磁盘较满时需要一两分钟。
+Takes effect on the next scan.	下次扫描时生效。
+Temporary files	临时文件
+Temporary files with a git repository	含 git 仓库的临时文件
+Terminal and app sessions and settings	终端和应用的会话与设置
+Terminal keys and logins	终端的密钥和登录信息
+Terminal, SSH and cloud logins	终端、SSH 和云端的登录信息
+Terraform plugins (terraform init brings them back)	Terraform 插件（terraform init 可恢复）
+That file usually holds a password or key, so I will not send it.	这类文件通常存有密码或密钥，因此不会发送。
+The AI did not answer within 3 minutes.	AI 在 3 分钟内没有回应。
+The AI said: {0}	AI 的看法：{0}
+The Git project {0} has no copy on the internet. If it is not saved, it is lost.	Git 项目 {0} 在网上没有副本。如果不保存就会丢失。
+The WSL disk is still on this PC. Install WSL and run:	WSL 磁盘仍在这台电脑上。请安装 WSL 并运行：
+The address is not the maker's, so nothing was downloaded.	该地址不属于制造商，因此未下载任何内容。
+The backup belongs to the user {0}, and this one is called {1}. AI conversations are tied to the folder path: for them to show up, use a user with the same name.	备份属于用户 {0}，而当前用户是 {1}。AI 对话与文件夹路径绑定：要让它们出现，请使用同名用户。
+The backup did not finish	备份没有完成
+The connected monitors are not the same as in the backup, so I left their position alone.	当前连接的显示器与备份时不同，因此没有改动它们的位置。
+The download did not finish. Check the internet and try again.	下载未完成。请检查网络后重试。
+The entire Linux system	整个 Linux 系统
+The executables you downloaded and kept in a folder	你下载后放在文件夹里的可执行文件
+The file does not have the maker's signature, so I deleted it.	该文件没有制造商签名，已将其删除。
+The file does not have the maker's signature, so I did not open it.	该文件没有制造商签名，因此没有打开。
+The full list appears in Restore.	完整列表可在“恢复”中查看。
+The graphics card and the SSD do not have to wake up in the middle of the action	显卡和 SSD 不必在激战中唤醒
+The hosts file had {0} addresses that are missing here. Add them only if you recognize them:	原 hosts 文件中有 {0} 个地址这里没有。仅在你认识它们时才添加：
+The install folder has projects of yours inside, and the uninstaller may take everything with it	安装文件夹里有你的项目，卸载程序可能会把它们一起删掉
+The look came back as files, but it was not applied: {0}	外观文件已恢复，但未能应用：{0}
+The maker's page has what was made for this exact model	制造商页面提供专为此型号制作的内容
+The pointer always moves in proportion to your hand. Takes effect at the next sign-in	指针始终按手的移动等比例移动，下次登录后生效
+The program rebuilds it on its own when needed	程序需要时会自动重建
+The rest of the folder	文件夹的其余部分
+The two passwords do not match yet.	两次输入的密码还不一致。
+The whole folder	整个文件夹
+The {0} one. Choose the highest rate in Advanced display.	{0} 那台。请在高级显示中选择最高刷新率。
+The {0}x{1} monitor at {2} Hz did not accept the saved configuration. Is the video driver installed?	{0}x{1}、{2} Hz 的显示器没有接受保存的设置。显卡驱动装好了吗？
+These did not answer: {0}. Check the internet and search again.	以下来源没有响应：{0}。请检查网络后重新搜索。
+These do not start with Windows yet, because the program is not installed: {0}.	以下程序尚未安装，因此还不会随 Windows 启动：{0}。
+These tasks need an administrator or another program. Import them in Task Scheduler: {0}.	这些任务需要管理员权限或其他程序。请在任务计划程序中导入：{0}。
+This PC has no Windows license stored on the motherboard. Check that you have a key or a digital license before formatting.	这台电脑的主板里没有 Windows 许可证。格式化之前，请确认你有密钥或数字许可证。
+This Windows does not have winget yet. Open the Microsoft Store, update App Installer and try again.	此 Windows 还没有 winget。请打开 Microsoft Store，更新“应用安装程序”后重试。
+This Windows is older than the backup. The step by step is for after you reinstall.	此 Windows 比备份更旧。分步指南用于重装系统之后。
+This item cannot be deleted from here.	此项目不能在这里删除。
+This place is on the Windows disk and disappears when you format. Use it only for testing.	这个位置在 Windows 所在磁盘上，格式化后会消失，只适合测试。
+This program can open files on the PC by itself, and it cannot be blocked from here. If that bothers you, use Claude Code or Codex.	这个程序能自行打开电脑里的文件，在这里无法阻止。如果介意，请使用 Claude Code 或 Codex。
+Tick everything safe	选中所有安全项
+Tick the ones that should stop starting by themselves. They stay installed, and unticking brings them back.	勾选不再自动启动的程序。它们仍保持安装，取消勾选即可恢复。
+Tick to remove. They all come back through the Microsoft Store, but data stored in them is lost.	勾选要移除的应用。它们都能从 Microsoft Store 装回来，但其中的数据会丢失。
+Tick what it suggested	按它的建议勾选
+Tips on the lock screen	锁屏上的提示
+To bring the look back, the taskbar disappears for a few seconds.	恢复外观时，任务栏会消失几秒钟。
+To reinstall everything at once later	方便以后一次全部重装
+To send straight to the cloud, set up rclone. Or choose your Google Drive folder.	要直接传到云端，请配置 rclone，或者选择 Google Drive 文件夹。
+Too big for the Recycle Bin: {0}	回收站放不下：{0}
+Tune Windows	调校 Windows
+Turn off Fast startup	关闭快速启动
+Turn off Memory integrity	关闭内存完整性
+Turn off background game recording	关闭后台游戏录制
+Turn off mouse acceleration	关闭鼠标加速
+Turn off the Sticky Keys shortcut	关闭粘滞键快捷方式
+Turn on Game Mode	开启游戏模式
+Turn on XMP or EXPO in the BIOS. It weighs heavily on 1% lows.	在 BIOS 中开启 XMP 或 EXPO。对 1% low 影响很大。
+Turn on hardware GPU scheduling	开启硬件加速 GPU 调度
+Turning off services, network tweaks, timers and process priority: they promise a lot, usually deliver little and can break things. The native NVMe driver from Windows Server also stays out: there are reports of safe mode failing to start.	关闭服务、网络调整、计时器和进程优先级：承诺很多，通常收益很小，还可能出问题。Windows Server 的原生 NVMe 驱动也未包含：有报告称安全模式无法启动。
+Turns off Game Bar capture. Keep it if you record with it	关闭 Game Bar 录制。如果你用它录像，请保留
+Turns the feature on, required by DLSS frame generation. Needs a restart	开启 DLSS 帧生成所需的功能，需要重启
+Two equal sticks double the bandwidth, and games feel it.	两条相同内存可使带宽翻倍，游戏受益明显。
+USB ports always awake	USB 端口保持唤醒
+Undo the look	撤销外观
+Undoing the look	正在撤销外观
+Unity Library (Unity rebuilds it when opened)	Unity 的 Library（打开时 Unity 会重建）
+Unity temporary files	Unity 临时文件
+Unreal intermediates	Unreal 中间文件
+Untick all	取消选择
+Uploading updates to other PCs	向其他电脑上传更新
+Use at least {0} characters.	至少使用 {0} 个字符。
+Use it here anyway	仍要在这里使用
+Variables and PATH: {0} updated.	变量和 PATH：已更新 {0} 项。
+Videos	视频
+Virtual machine or WSL disk. If you no longer use it, remove it through WSL, Hyper-V or VMware	虚拟机或 WSL 磁盘。如果不再使用，请通过 WSL、Hyper-V 或 VMware 移除
+WSL stays on the other disk, but the new Windows does not know it. Reconnect with `wsl --import-in-place`: {0}.	WSL 仍在另一块磁盘上，但新的 Windows 不认识它。请用 `wsl --import-in-place` 重新连接：{0}。
+Wallpaper, icon positions, taskbar, Start, colors, cursor and monitors	壁纸、图标位置、任务栏、开始菜单、颜色、光标和显示器
+Wallpaper, icons, taskbar and monitors. The taskbar disappears for a few seconds, and you can undo it.	壁纸、图标、任务栏和显示器。任务栏会消失几秒，并且可以撤销。
+Web build cache	网页构建缓存
+What came back is not repeated: fix what is listed below and continue the step.	已恢复的内容不会重复：解决下面的问题后继续此步骤。
+What can't be left behind?	哪些东西不能丢下？
+What is taking up space?	什么占用了空间？
+What it will see	它会看到什么
+What no backup brings back on its own.	任何备份都无法自动带回的内容。
+What was left out on purpose	有意不做的部分
+What weighs the most, and only you can change	影响最大，且只有你能更改
+Whatever already exists there is renamed, never deleted. Close the programs first.	原位置已有的内容会改名，绝不会删除。请先关闭相关程序。
+Where is the backup?	备份在哪里？
+Widgets and news	小组件和新闻
+Window managers and bars	窗口管理器和任务栏工具
+Window zones, shortcuts and settings	窗口分区、快捷键和设置
+Windows Update did not install everything (code {0}). Try again in Windows Settings.	Windows 更新未全部安装（代码 {0}）。请在 Windows 设置中重试。
+Windows Update downloads	Windows 更新的下载
+Windows Update is downloading and installing. It may take a few minutes.	Windows 更新正在下载并安装，可能需要几分钟。
+Windows asks for permission once and creates a restore point first, if that is turned on.	Windows 会请求一次权限，并先创建还原点（如已启用）。
+Windows could not open it, or you cancelled	Windows 无法打开，或你已取消
+Windows did not grant administrator permission, so nothing changed.	Windows 没有授予管理员权限，因此没有任何更改。
+Windows itself is the one that cleans this safely	只有 Windows 自己能安全清理这里
+Windows look	Windows 外观
+Windows returned the error {0}	Windows 返回错误 {0}
+Windows settings	Windows 设置
+Windows temporary files	Windows 临时文件
+Without a driver	缺少驱动
+Worktree in use	worktree 正在使用
+Worktree locked on purpose (git worktree lock)	特意锁定的 worktree（git worktree lock）
+Worktree with a broken .git file, so git cannot check it	worktree 的 .git 文件已损坏，git 无法检查
+You can test it in a separate folder before formatting, without touching anything on the PC.	格式化之前可以先在单独的文件夹里测试，不会改动电脑。
+You chose to keep it on {0}	你在 {0} 选择了保留
+You passed on it {0} times, so I stopped suggesting it on {1}	你跳过了 {0} 次，所以从 {1} 起不再建议
+Your PC at full speed	让你的电脑全速运行
+Your Ryzen X3D has two groups of cores, and AMD recommends Balanced so games stay on the one with more cache.	你的 Ryzen X3D 有两组核心，AMD 建议使用平衡计划，让游戏留在缓存更大的那组。
+Your folders on the Windows disk	Windows 磁盘上你的文件夹
+Your upload stops serving updates to the internet	你的上传带宽不再用来向互联网分发更新
+a backup with this name already exists, try again in a second	同名备份已存在，请稍等一秒再试
+already like this	已经是这样
+and {0} more	还有 {0} 个
+cancelled	已取消
+changed or failed while copying	复制时发生变化或失败
+changed since the scan, so I can no longer be sure it can be generated again	扫描后有改动，无法再保证可以重新生成
+changed since the scan: {0}	扫描后有改动：{0}
+commits outside any branch: {0}	不属于任何分支的提交：{0}
+copied while the program was open, may be incomplete	复制时程序仍在运行，可能不完整
+could not check the path: {0}	无法检查路径：{0}
+could not copy all the taskbar icons	无法复制全部任务栏图标
+could not copy the Start menu	无法复制开始菜单
+could not copy the wallpaper	无法复制壁纸
+could not generate: {0}	无法生成：{0}
+could not open	未能打开
+could not open {0}: {1}	无法打开 {0}：{1}
+could not reconnect folder {0} to {1}	无法把文件夹 {0} 重新链接到 {1}
+could not save what you chose to keep: {0}	无法保存你选择保留的内容：{0}
+dangerous path inside the backup	备份中有危险路径
+deleted only part of it. The rest is in {0} ({1})	只删除了一部分。其余在 {0}（{1}）
+does not fit in the Recycle Bin. Tick the option to delete for good to remove it	回收站放不下。请勾选彻底删除来移除
+done	已完成
+exists only in the cloud	只存在于云端
+failed without saying why	失败，原因不明
+files that git ignores and that won't come back: {0}	被 git 忽略且无法恢复的文件：{0}
+has an Unwipe backup inside	里面有 Unwipe 备份
+in use by a program, or no permission. Nothing was deleted	被程序占用或没有权限。没有删除任何内容
+is a protected folder (credentials, AIs or Windows)	是受保护的文件夹（凭据、AI 或 Windows）
+is a shortcut to another folder, I did not follow it	是指向其他文件夹的链接，没有跟进
+is a shortcut to another place	是指向其他位置的链接
+is a system or personal folder, or has one inside	是系统或个人文件夹，或其中包含这类文件夹
+is a whole disk or a network folder	是整个磁盘或网络文件夹
+is the folder this app is running from	是本应用运行所在的文件夹
+list	列表
+maker not on my list	制造商不在我的列表中
+needs administrator	需要管理员
+no longer exists	已不存在
+no remote, exists only on this PC	没有远程仓库，只存在于这台电脑
+open in another program	被其他程序占用
+other caches	其他缓存
+part {0} is damaged or incomplete	分卷 {0} 已损坏或不完整
+stashes: {0}	已保存的 stash：{0}
+the Recycle Bin did not take {0}	回收站没有接收 {0}
+the Recycle Bin refused: {0}	回收站拒绝了：{0}
+the folder is gone, but the record stayed. Run `git worktree prune` in the main repository	文件夹已删除，但记录还在。请在主仓库运行 `git worktree prune`
+the key file is damaged	密钥文件已损坏
+the look file is damaged	外观文件已损坏
+the manifest is damaged	清单已损坏
+the manifest points outside the backup	清单指向了备份之外
+the password is too short	密码太短
+the program list is not in this backup	此备份中没有程序列表
+the settings file is damaged	设置文件已损坏
+this backup was made by a newer version of the app	这个备份由更新版本的应用创建
+this item is protected	此项目受保护
+today	今天
+uncommitted files: {0}	未提交的文件：{0}
+unexpected error, stopped at this item	意外错误，停在此项目
+unexpected file type in the backup	备份中有意外的文件类型
+unknown	时间未知
+unknown item inside the backup	备份中有未知项目
+unmerged branch, but already pushed to the remote	分支未合并，但已推送到远程
+unmerged branch, unpushed commits: {0}	分支未合并，未推送的提交：{0}
+unpushed commits: {0}	未推送的提交：{0}
+up to date	已是最新
+wrong password	密码错误
+yesterday	昨天
+{0} Git projects here have no copy on the internet, such as {1}. If they are not saved, they are lost.	这里有 {0} 个 Git 项目在网上没有副本，例如 {1}。如果不保存就会丢失。
+{0} already existed and became {1}	{0} 已存在，改名为 {1}
+{0} already exists	{0} 已存在
+{0} browsers	{0} 浏览器
+{0} cache	{0} 缓存
+{0} changes to apply	{0} 项更改待应用
+{0} days ago	{0} 天前
+{0} did not return an answer I understand. Open it once and check that you are signed in.	{0} 没有返回可理解的回答。请打开它一次，确认登录仍然有效。
+{0} does not match what was saved	{0} 与保存的内容不一致
+{0} files were left out	{0} 个文件未包含
+{0} files, {1}. I only read names, sizes and dates.	{0} 个文件，{1}。只读取名称、大小和日期。
+{0} free	{0} 可用
+{0} free of {1}	可用 {0}，共 {1}
+{0} is in use. Close the program and try again ({1})	{0} 正在使用中。请关闭程序后重试（{1}）
+{0} is looking at the list	{0} 正在查看列表
+{0} items	{0} 项
+{0} items in {1}	{1} 中的 {0} 项
+{0} items ticked	已选 {0} 项
+{0} items ticked, out of {1} found	已勾选 {0} 项，共找到 {1}
+{0} items, {1}	{0} 项，{1}
+{0} items. Emptying it removes the chance to undo	{0} 项。清空后就无法撤销
+{0} items. Nothing was thrown away in the last 30 days	{0} 项。最近 30 天没有新增
+{0} locks passwords and logins to this Windows, and they will not open on the new one. Sometimes extensions are turned off too. Sync the account or export the passwords before formatting.	{0} 把密码和登录信息绑定在当前 Windows 上，在新系统里无法打开。有时扩展也会被停用。格式化之前请同步账户或导出密码。
+{0} look settings were not applied.	{0} 项外观设置未能应用。
+{0} missing. Install the ones you still use from here:	还缺 {0} 个。请在这里安装仍在使用的：
+{0} models	{0} 模型
+{0} months ago	{0} 个月前
+{0} of {1}	{0} / {1}
+{0} of {1} stayed, in use by a program	{1} 个中有 {0} 个留下，被程序占用
+{0} of {1} ticked	已勾选 {0} / {1}
+{0} profiles: favorites, history and extensions	{0} 个配置文件：收藏夹、历史记录和扩展
+{0} removed here so far, in {1} items.	在这里已清理 {0}，共 {1} 项。
+{0} system folders were left out for lack of permission. That is normal.	有 {0} 个系统文件夹因没有权限而跳过。这是正常的。
+{0} warnings	{0} 条注意事项
+{0} would take {1} of {2} items. The reason is shown in each one.	{0} 建议带走 {2} 项中的 {1} 项。每一项都写有原因。
+{0} years ago	{0} 年前
+{0}'s official tool finds out what is missing and installs it	{0} 官方工具会找出缺少的驱动并安装
+{0}, the latest one	{0}，已是最新版
+{0}. Nothing was deleted	{0}。没有删除任何内容
+{0}. The project is idle	{0}。项目已闲置
+{0}. The project is idle, but I can't be sure everything can be downloaded again	{0}。项目已闲置，但不能保证全部都能重新下载
+{0}. The project is in use	{0}。项目正在使用
+{0}. While open they lock files, and whatever cannot be read is left out.	{0}。它们打开时会占用文件，读不到的内容不会进入备份。
+{0}: I opened the removal screen. Finish there and scan again.	{0}：已打开卸载界面。请在那里完成，然后重新扫描。

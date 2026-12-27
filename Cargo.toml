@@ -1,0 +1,49 @@
+[package]
+name = "unwipe"
+version = "0.1.0"
+edition = "2024"
+description = "Choose, back up and bring back what matters on a PC before formatting Windows"
+license = "MIT"
+
+[lib]
+name = "unwipe"
+path = "src/lib.rs"
+
+[[bin]]
+name = "unwipe"
+path = "src/main.rs"
+
+[dependencies]
+age = "0.13"
+dirs = "7"
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow"] }
+raw-window-handle = "0.6"
+rayon = "1.12"
+rfd = "0.18"
+rusqlite = { version = "0.44", features = ["bundled", "backup"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+trash = "5.4.2"
+tar = { version = "0.4", default-features = false }
+windows = { version = "0.62", features = ["Win32_System_Com", "Win32_UI_Shell", "Win32_UI_Shell_Common"] }
+windows-sys = { version = "0.101.0", features = ["Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_System_Power", "Win32_Foundation", "Win32_Globalization", "Win32_System_Registry", "Win32_System_Threading", "Win32_UI_Shell", "Win32_UI_Controls", "Win32_UI_WindowsAndMessaging", "Win32_Storage_FileSystem", "Win32_System_Diagnostics_ToolHelp", "Win32_System_SystemInformation"] }
+winreg = "0.56"
+zstd = { version = "0.14", features = ["zstdmt"] }
+
+png = { version = "0.18", optional = true }
+
+[features]
+# Development only: `--screenshots folder` takes pictures of the screens.
+screenshots = ["dep:png"]
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
